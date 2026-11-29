@@ -407,6 +407,12 @@
     "prompt_version": 1,
     "summary": "This is a review of Claude Opus 5, based on hands-on time with the model. It includes a personality analysis, live benchmark results from a 7-model evaluation, and a verdict on its future use. The review also discusses Opus 5's \"neurotic\" personality, a \"verbosity problem,\" and its performance on a benchmark leaderboard."
   },
+  "https://www.lennysnewsletter.com/p/coding-is-solvednow-what-do-we-do": {
+    "created_at": "2026-11-29T19:01:59.385133+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Simon Willison, a software engineer for 27 years, states his job has changed more in the past year than in his entire career. The discussion covers his predictions for 2027, the concept of \"AI mania,\" and the existential angst hitting engineers due to AI. It also addresses how AI impacted game development, the potential solution for prompt injection, and why every engineer now needs a marketing co-founder."
+  },
   "https://www.lennysnewsletter.com/p/community-wisdom-community-wisdom": {
     "created_at": "2026-10-11T16:35:29.845499+00:00",
     "model": "gemini-2.5-flash",
@@ -2056,6 +2062,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "This week's takes for B2B and AI founders include insights on optimizing AI model costs and reporting growth transparently. The article also covers navigating pricing pressures, adapting products for AI agents, and strategizing around acquisition targets and AI security."
+  },
+  "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-agents-are-the-new-buyer-2021-marks-are-worth-2x-and-seed-startups-cant-pay-600k-engineers/": {
+    "created_at": "2026-11-29T19:02:21.150484+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The analysis focuses on a shift where agents are now doing much of the buying, purchasing differently than humans, and being harder to win but also much harder to lose. This impacts product development, prioritizing APIs over human-centric UIs, and challenges traditional marketing automation built for human workflows. Other discussion points include the difficulty for seed startups to afford high engineer salaries and the need for realistic valuations for 2021-vintage companies growing below top quartile."
   },
   "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-anthropics-6000-employees-a-2027-without-nvidia-as-a-buyer-and-why-muse-is-replacing-marketing-automation/": {
     "created_at": "2026-11-22T18:18:10.460092+00:00",

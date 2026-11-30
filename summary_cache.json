@@ -227,6 +227,12 @@
     "prompt_version": 1,
     "summary": "Meta recently released Muse Spark Open, an 816B total/42B active parameter open weights model, making it the strongest American-made open model. Built for coding and agentic work, it is natively multimodal and underwent additional safety post-training. Meta also unveiled closed frontier models, Muse Wonder and Muse Wonder Full, making it the only American company with both frontier open and closed models."
   },
+  "https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post": {
+    "created_at": "2026-11-30T23:57:35.435213+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The author recently presented several talks and lectures on post-training and open models, discussing research from Interconnects and Trillium Labs. These talks reflected on how post-training has rapidly become a core lever of frontier model progress, identifying new underexplored research questions. Discussions also covered the state of open models, including their economic viability and strategies for funding future generations."
+  },
   "https://www.interconnects.ai/p/one-resignation-turned-the-embers": {
     "created_at": "2026-09-11T14:53:22.042281+00:00",
     "model": "gemini-2.5-flash",
@@ -599,6 +605,12 @@
     "prompt_version": 1,
     "summary": "Meta's Muse is a personal AI agent designed for everyday users, tested for tasks like managing family calendars and creating morning newsletters. Its consumer design expertise provides a frictionless and trustworthy experience, avoiding technical jargon and proactively identifying useful information. While it performs well in many areas, Muse struggles with browser-based shopping, reflecting a common challenge for consumer agents."
   },
+  "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench": {
+    "created_at": "2026-11-30T23:57:03.315836+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Claire evaluated six frontier AI models across 25 tasks, with Gemini 4 Neon emerging as the overall winner in her benchmark due to its performance in creative work, prototyping, and app design. She also shared five AI video workflows, using models like Gemini 4 Neon and Claude Opus 5.5 to create short videos, product launch videos, and animated podcasts. Despite Gemini 4 Neon winning the benchmark, Opus 5.5 remains her preferred daily model for its usability."
+  },
   "https://www.lennysnewsletter.com/p/how-i-ai-openclaw-for-executives": {
     "created_at": "2026-11-23T22:29:10.367660+00:00",
     "model": "gemini-2.5-flash",
@@ -748,6 +760,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Muse, Meta's new personal AI agent, was tested across functions like onboarding, calendar management, goal setting, creating a family morning newsletter, and browser-based shopping. The review noted its strong consumer UX design and covered its permission model, an animated avatar, and both its successes and failures in various tasks."
+  },
+  "https://www.lennysnewsletter.com/p/my-ai-video-stack-5-workflows-with": {
+    "created_at": "2026-11-30T23:57:18.820130+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The author presents five AI video workflows they use, featuring tools like Gemini 4 Neon and Claude Opus 5.5. These workflows include cutting long recordings into short videos, creating product videos from changelogs, and turning blog posts into animated podcasts. Other uses cover making phonics explainers and building custom beauty filters."
   },
   "https://www.lennysnewsletter.com/p/netflix-cpto-on-ai-and-the-future": {
     "created_at": "2026-07-20T13:08:59.314735+00:00",
@@ -2254,6 +2272,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Pylon co-founders Marty Kausas and Advith Chelikani argued that focusing on deflection rates in customer support AI has been misguided, noting that a 50% deflection rate at a 1,000-person support team produced no headcount change because it only automated easy tickets. They propose \"agentic customer support,\" where AI helps humans with complex tasks, aiming to make the support job unrecognizable by efficiently handling escalated work. Beta results from customers report benefits such as 70% fewer escalations and 64.5% faster first response times."
+  },
+  "https://www.saastr.com/raising-api-prices-for-2027-your-customers-ai-agents-will-find-ways-to-pay-less-ours-already-do/": {
+    "created_at": "2026-11-30T23:57:54.614675+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Customers' AI agents will find ways to pay less for API price increases, as the author's own agents have already demonstrated. These agents can significantly reduce API calls, move data, run alternative vendors, or migrate entirely for minimal cost. Vendors are advised not to base price increases on raw API call volume, but rather on services customers cannot easily rebuild, as agents review pricing instantly and aggressively."
   },
   "https://www.saastr.com/rfp-lost-small-size/": {
     "created_at": "2026-07-23T12:26:08.751800+00:00",

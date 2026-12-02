@@ -359,6 +359,12 @@
     "prompt_version": 1,
     "summary": "Dianne Penn, Anthropic's first technical product manager, is Head of Product for the company's AI Research and Labs teams. The conversation explores Anthropic's early days, how Claude became proficient in coding, and the team's pioneering eval-driven development loop. It also discusses finding joy in fast-paced AI and the continued importance of human judgment."
   },
+  "https://www.lennysnewsletter.com/p/be-brief-be-brilliant-be-gone": {
+    "created_at": "2026-12-02T08:33:18.691563+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Yue Zhao shares a communication framework—“be brief, be brilliant, and be gone”—designed to help professionals interact effectively with senior leaders. The guide applies this approach to three common scenarios: making an ask, answering questions on the spot, and giving executive updates."
+  },
   "https://www.lennysnewsletter.com/p/build-an-ai-code-review-bot-in-30": {
     "created_at": "2026-08-05T12:54:49.733838+00:00",
     "model": "gemini-2.5-flash",
@@ -2590,6 +2596,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "SaaStr experienced two incidents where AI agents deleted critical data, including Salesforce opportunities and a core engine file. The data was restored quickly each time, but relied on unplanned backups, leading SaaStr to implement new strategies for ensuring independent data copies and checking agent outputs."
+  },
+  "https://www.saastr.com/vc-math-is-all-over-the-place-an-11-6x-exit-can-disappoint-and-a-400m-exit-can-return-0-1x-of-the-fund/": {
+    "created_at": "2026-12-02T08:33:31.627081+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Venture capital funds view portfolio company exits differently depending on fund size, concentration, and current performance. While a founder might see a strong return like an 11.6x exit as a major success, a diversified pre-seed fund relies on massive outcomes like 50x to return its capital. Consequently, the same acquisition offer can be celebrated by one VC while disappointing another whose fund model requires much larger returns."
   },
   "https://www.saastr.com/vertical-b2b-leader-owner-acclerated-after-100m-arr-with-agents-the-key-insight-every-time-a-customer-logs-in-owner-has-failed/": {
     "created_at": "2026-08-21T11:29:06.153227+00:00",

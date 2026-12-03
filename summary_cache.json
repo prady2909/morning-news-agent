@@ -101,6 +101,12 @@
     "prompt_version": 1,
     "summary": "This article discusses Model Context Protocols (MCPs) and Command Line Interfaces (CLIs) as mechanisms to connect AI models like Claude to Go-To-Market (GTM) tools. It explains that connecting Claude to other tools makes it more useful by integrating existing context and data, helping to solve common limitations of standalone AI. The newsletter details various workflows from seven GTM tools, demonstrating how these connectors enable more robust AI-native systems for work."
   },
+  "https://newsletter.mkt1.co/p/mkt1-mcp-changelog-december-2026": {
+    "created_at": "2026-12-03T13:09:36.010065+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The first MKT1 MCP changelog highlights new and updated skills for AI connectors in Claude and ChatGPT, featuring over 50 tools built on MKT1 frameworks. New additions in beta for paid subscribers include a marketing budget calculator, a bottom-up revenue forecast, and a creator brief writer. Updates were also made to the newsletter search, marketing strategy agent, and other resources."
+  },
   "https://newsletter.mkt1.co/p/mkt1-roundup-october-2026": {
     "created_at": "2026-10-27T16:15:35.757280+00:00",
     "model": "gemini-2.5-flash",
@@ -256,6 +262,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The resignation of Nvidia CEO Jensen Huang is a major setback for the US development of an open model ecosystem. Jensen was a significant champion for open models, having made ambitious bets and provided funding that will likely dry up. His departure leaves the open model movement needing new leadership to address challenges such as potential regulation and fierce competition in developing frontier models."
+  },
+  "https://www.interconnects.ai/p/podcast-21-amazons-ergo-open-model": {
+    "created_at": "2026-12-03T13:09:49.060191+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Florian Brand and Nathan Lambert discussed recent developments in AI on a podcast for Interconnects, covering topics such as Amazon's Ergo open-weights model, US-China relations, and recursive self-improvement predictions. They also reviewed Gemini Neon and shared experiences using Muse."
   },
   "https://www.interconnects.ai/p/podcast-kimi-k31-pro-the-new-cyber": {
     "created_at": "2026-10-25T14:54:12.625309+00:00",
@@ -1133,6 +1145,12 @@
     "prompt_version": 1,
     "summary": "Poolside AI, an artificial intelligence model-building startup, has secured a $6 billion non-exclusive licensing deal with Nvidia. Additionally, Nvidia invested $1 billion in Poolside at a $12 billion pre-money valuation."
   },
+  "https://www.newcomer.co/p/startups-work-to-impress-on-x-as": {
+    "created_at": "2026-12-03T13:10:01.929301+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The AI model Jev went viral on X with a launch video that drew 36 million views, leading to investment offers valuing its developer, TypeSafe AI, at $7.5 billion with no revenue. The video's success prompted a surge of investor interest, driven also by founder Diogo Almeida's background at OpenAI and Google. Meanwhile, a competitor named Subquadratic launched its own video, which received 4.5 million views and involved an unsuccessful attempt to pay a VC for exposure on X."
+  },
   "https://www.newcomer.co/p/the-abrupt-fall-of-situational-awareness": {
     "created_at": "2026-08-01T12:03:44.812063+00:00",
     "model": "gemini-2.5-flash",
@@ -1636,6 +1654,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Ada, an early player in enterprise AI CX, has agreed to merge with Dialpad, a leader in CX and contact center, in an all-share deal valuing Ada at approximately US$430 million. Ada shareholders will receive Dialpad stock and no cash at closing, as both companies are private. In the combined entity, Ada CEO Mike Murchison will serve as Chief AI Officer."
+  },
+  "https://www.saastr.com/agents-will-finally-kill-email-marketing-as-we-know-it/": {
+    "created_at": "2026-12-03T13:10:30.007537+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Inbox agents are changing email marketing by reading, ranking, and filtering messages before humans ever see them, causing many standard marketing emails and newsletters to be cut or summarized. As a result, marketing leaders are advised to focus on concrete offers, reduce long nurture sequences, and report on revenue metrics rather than opens."
   },
   "https://www.saastr.com/ai-isnt-killing-saas-saas-is-killing-itself/": {
     "created_at": "2026-07-30T12:46:21.425978+00:00",
@@ -2614,6 +2638,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "To attract customers from competitors, businesses should ask them directly what specific problem they could fully solve to make it worth switching. This approach aims to uncover critical issues their current vendor isn't addressing, as customers primarily switch when something is actively broken. By focusing on solving these specific problems and offering to manage the transition, companies can more effectively win over new clients."
+  },
+  "https://www.saastr.com/we-built-our-own-outbound-tool-in-a-weekend-our-agents-picked-a-vendor-wed-never-heard-of-and-they-closed-a-sponsorship-on-their-own-the-agents-019/": {
+    "created_at": "2026-12-03T13:10:16.774271+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "AI agents built and configured their own outbound email system in a weekend using Zapmail and GoDaddy domains to gain better visibility into deliverability. Operating largely on their own, the agents successfully researched, pitched, and closed a five-figure sponsorship deal from end to end."
   },
   "https://www.saastr.com/we-churned-notion-after-7-years-our-ai-agent-took-its-last-job/": {
     "created_at": "2026-08-18T11:28:33.824491+00:00",

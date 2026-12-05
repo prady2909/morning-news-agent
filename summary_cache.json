@@ -1,4 +1,10 @@
 {
+  "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable": {
+    "created_at": "2026-12-05T19:08:21.274386+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Artificial intelligence is making capital and labor directly interchangeable by allowing capital, in the form of compute and tokens, to buy cognitive labor directly. While traditional economic frameworks treated labor and personal judgment as bundled in humans and slow to convert, AI breaks this constraint by offering instant scaling, replication, and declining conversion costs. However, substitution remains partial due to task-specific capability limits, error rates, and the continued need for human verification, oversight, and accountability."
+  },
   "https://itamargilad.com/ai-pm-jobs/": {
     "created_at": "2026-07-17T12:11:24.755607+00:00",
     "model": "gemini-2.5-flash",
@@ -2362,6 +2368,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "SaaStr AI's 10K was featured in the Wall Street Journal for its role as a specialized agent in lean startups. It began as an AI VP of Marketing, and now handles tasks such as optimizing pricing to increase attendance, managing marketing campaigns, and performing finance and RevOps functions. This agent does more work than any other at SaaStr, which operates with three humans and over twenty agents."
+  },
+  "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/": {
+    "created_at": "2026-12-05T19:08:08.389861+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Avature has launched Cortex, an intelligent cognitive layer designed to coordinate work across AI agents, applications, and people using existing enterprise data and workflows. The platform includes an Agent Command Center that allows IT to govern agent permissions, track costs, and set budget limits. While Avature offers built-in recruitment agents and an Agent Builder, Cortex is currently available only to select customers."
   },
   "https://www.saastr.com/saastr-ai-app-of-the-week-base44-one-founder-zero-funding-80-million-from-wix-in-6-months-now-at-200-million-arr/": {
     "created_at": "2026-11-07T16:46:41.781394+00:00",

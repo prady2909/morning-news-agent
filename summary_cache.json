@@ -749,6 +749,12 @@
     "prompt_version": 1,
     "summary": "This item presents an honest take on Grok Bot, Grok 4.6, and Cursor Origin, recent shipments from xAI and Cursor. The author performed a solo breakdown, including setting up five Grok Bots, running Grok 4.6 through a Claire Weighted Index, and using Origin as a GitHub replacement. The review highlights what is worth attention, what is overhyped, and where the author is personally focusing time."
   },
+  "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role": {
+    "created_at": "2026-12-06T19:05:29.101692+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Forward deployed engineering is the fastest-growing role in tech, with job postings up 400% in the past year, though few people understand what the role entails. Jack Gaul, Lead Deployed Software Engineer at Serval, discusses what a forward deployed engineer does, the core skills required, and why moving into deployment may be a strong career move for product managers."
+  },
   "https://www.lennysnewsletter.com/p/jev-8-real-use-cases-for-the-fastest": {
     "created_at": "2026-09-30T16:43:37.236038+00:00",
     "model": "gemini-2.5-flash",
@@ -2105,6 +2111,12 @@
     "prompt_version": 1,
     "summary": "ICONIQ data reveals companies with over 100% revenue growth increased median headcount by 133% in the first half of 2026, surpassing prior years. In contrast, companies with 50%-100% revenue growth cut their headcount expansion from 46% to 25% in a single year. This reflects contrasting hiring strategies across different revenue growth bands."
   },
+  "https://www.saastr.com/if-you-get-a-strong-ma-offer-should-you-sell/": {
+    "created_at": "2026-12-06T19:05:41.967245+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Evaluating a strong M&A offer is one of the hardest decisions a founder faces, as buyers' priorities change and current offers rarely return. While case studies like Cursor show massive rewards from refusing acquisition offers to continue compounding, examples like Figma and the diverging financial incentives of founders versus venture capitalists highlight the significant risks of declining a guaranteed payout."
+  },
   "https://www.saastr.com/if-youre-refounding-your-b2b-company-for-ai-make-your-product-cheaper-probably-much-cheaper/": {
     "created_at": "2026-11-17T19:41:23.208076+00:00",
     "model": "gemini-2.5-flash",
@@ -2512,6 +2524,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "About $300 billion in risky corporate loans, including roughly $100 billion from B2B software companies, is scheduled to mature in 2028 and 2029. Many of these software companies are growing slower than their debt assumed and face competition from AI-native firms, while refinancing decisions are mostly due in 2027. Lenders have already repriced software debt downwards, and a significant number of defaults or lender takeovers are expected."
+  },
+  "https://www.saastr.com/the-725-million-tealium-exit-is-175-million-in-cash-how-big-but-not-huge-exits-really-get-structured/": {
+    "created_at": "2026-12-06T19:05:54.850207+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Zeta Global is acquiring Tealium for up to $725 million, with the transaction structured as $525 million paid upfront—consisting of $175 million in cash and $350 million in Zeta stock—along with up to $200 million more in stock based on future earnout targets. Tealium brings approximately $170 million in revenue, positive cash flow, and gross margins above 70% to the deal. Additionally, the acquisition includes a $40 million performance-based equity pool for employees who stay through a three-year vesting period."
   },
   "https://www.saastr.com/the-agent-led-growth-playbook-a-10-minute-inbound-booking-a-46-of-50-aeo-score-and-why-first-party-data-beats-every-signal-tool-the-agents-017/": {
     "created_at": "2026-10-24T14:19:51.152620+00:00",

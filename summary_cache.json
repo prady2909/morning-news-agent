@@ -5,6 +5,18 @@
     "prompt_version": 1,
     "summary": "Artificial intelligence is making capital and labor directly interchangeable by allowing capital, in the form of compute and tokens, to buy cognitive labor directly. While traditional economic frameworks treated labor and personal judgment as bundled in humans and slow to convert, AI breaks this constraint by offering instant scaling, replication, and declining conversion costs. However, substitution remains partial due to task-specific capability limits, error rates, and the continued need for human verification, oversight, and accountability."
   },
+  "https://cutlefish.substack.com/p/tbm-454-a-different-kind-of-high": {
+    "created_at": "2026-12-08T00:23:18.887381+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The text contrasts conventional \"high agency\"—taking individual ownership over circumstances rather than blaming them—with an ecological perspective where individuals and their environment are mutually constitutive. Instead of viewing agency as asserting the will against the world or acting independently, this alternative view sees agency as realized *through* our ongoing engagement, relationships, and environment."
+  },
+  "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai": {
+    "created_at": "2026-12-08T00:24:27.650342+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The source text covers multiple AI developments, including BosonAI's Higgs-Multilingual voice-cloning benchmark, a European research case study where an AI agent autonomously built and maintained popular models on Hugging Face, and Google's release of CellGemma to accelerate cancer research."
+  },
   "https://itamargilad.com/ai-pm-jobs/": {
     "created_at": "2026-07-17T12:11:24.755607+00:00",
     "model": "gemini-2.5-flash",
@@ -34,6 +46,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "ICE scoring is an idea evaluation technique that rates ideas on Impact, Confidence, and Ease, multiplying these values to generate a prioritization score. However, despite its apparent simplicity, ICE is often misunderstood and misused, which can lead to bad decisions and wasted effort instead of effective prioritization."
+  },
+  "https://knowledge.gtmstrategist.com/p/clickup-pipeline-recovery-speed-to-lead": {
+    "created_at": "2026-12-08T00:23:35.519927+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "ClickUp's growth operations principal, Andy Cabasso, focuses on improving internal tools and workflows to prevent pipeline leaks and increase lead conversion without spending more on marketing. By implementing a daily pipeline recovery workflow and a speed-to-lead scoreboard, his team successfully lifted their lead-to-opportunity conversion rate by 25%."
   },
   "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch": {
     "created_at": "2026-08-16T11:22:13.444086+00:00",
@@ -148,6 +166,18 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The September MKT1 Roundup is a bonus newsletter for paid subscribers, covering upcoming events, updates to the MKT1 MCP, and marketing insights. It details office hours for paid subscribers this Friday, the MKT1 x Lovable Buildathon on 10/28, and information on 5 new skills and 7 skill updates for the MKT1 MCP. Prices for new subscribers will increase on 10/1, though existing subscribers can lock in the current annual rate before then."
+  },
+  "https://seanellis.substack.com/p/building-an-ai-native-growth-team": {
+    "created_at": "2026-12-08T00:23:48.320894+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Growth and marketing professionals must balance leveraging AI for repetitive and technical tasks while avoiding outsourcing the critical thinking needed to develop personal judgment. By using AI to handle easier responsibilities, professionals can concentrate on asking insightful questions, exercising creativity, and focusing on intellectually challenging work. Additionally, AI is transforming how growth teams are structured, placing a higher premium on adaptability, intellectual curiosity, and the ability to work alongside AI rather than relying on specific platform knowledge."
+  },
+  "https://thegtmnewsletter.substack.com/p/open-model-adoption-jeffrey-morgan-ollama": {
+    "created_at": "2026-12-08T00:24:01.534898+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Enterprises are increasingly adopting open models due to budget constraints, with AT&T shifting 40% of its AI usage to them and targeting 70%. Ollama CEO Jeffrey Morgan notes that Ollama now serves 9 million developers and 85% of the Fortune 500. Morgan forecasts that 90% of everyday AI tasks will run locally within a year."
   },
   "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my": {
     "created_at": "2026-08-11T11:46:39.291371+00:00",
@@ -280,6 +310,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The podcast discussed Kimi K3.1 Pro, noting its mixed reaction despite incredible benchmark scores. Questions were raised about its adoption and the implications of serving a 3-trillion parameter model. The developers intentionally reduced the model's offensive cyber capabilities as part of their open-weight principles."
+  },
+  "https://www.interconnects.ai/p/rsis-human-factors": {
+    "created_at": "2026-12-08T00:24:14.486828+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The AI industry has a major blindspot regarding the crucial role of human factors, organizational structures, and competitive motivations in building frontier models. How large groups of humans and organizations function together can be more important than individual star researchers or the models performing recursive self-improvement (RSI). Furthermore, intense competition and human drivers like personal status and the desire to win can override sense-making and safety considerations."
   },
   "https://www.interconnects.ai/p/teaching-everyone-to-fish-for-tokens": {
     "created_at": "2026-08-18T11:28:18.752564+00:00",
@@ -605,6 +641,12 @@
     "prompt_version": 1,
     "summary": "A product manager at Melio, Daniel Blum, built a self-improving AI system using Claude and Cowork that manages 70% to 80% of his workday. This system handles tasks like managing Notion boards, preparing for the week, and scanning communications, allowing him to accomplish a week's worth of work in a single day. The system also learns from his edits without explicit feedback and includes a 15-minute onboarding for other employees."
   },
+  "https://www.lennysnewsletter.com/p/how-i-ai-how-two-basketball-coaches": {
+    "created_at": "2026-12-08T00:22:52.591634+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Basketball coaches and Hoopsalytics co-founders Bill Dettering and Mike Murphy discuss how they built an AI assistant coach using Claude Code to turn box scores into lineup recommendations, scouting reports, and player evaluations. The system translates roughly 120 data points per game into practical coaching advice while supporting, rather than replacing, human coaching judgment."
+  },
   "https://www.lennysnewsletter.com/p/how-i-ai-how-two-spacexai-designers": {
     "created_at": "2026-09-14T16:49:47.189828+00:00",
     "model": "gemini-2.5-flash",
@@ -718,6 +760,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "AI models, while capable of creativity, tend to produce generic designs due to their training to make safe and predictable choices. To achieve world-class designs, users must push AI beyond these patterns by exploring broad ideas through varied prompts and seed strings. Further refinement involves using \"design critic\" subagents to provide objective feedback, incorporating image and video generation for enriched visuals, and polishing the final product by removing non-essential elements."
+  },
+  "https://www.lennysnewsletter.com/p/how-two-basketball-coaches-built": {
+    "created_at": "2026-12-08T00:23:06.082698+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Basketball coaches and Hoopsalytics co-founders Bill Dettering and Mike Murphy used Claude Code to add an AI assistant coach to their PHP and MySQL platform. In a recent podcast episode, they demonstrate how encoding coaching expertise into prompts allows them to transform game data into summaries, scouting reports, lineup recommendations, and shooting evaluations."
   },
   "https://www.lennysnewsletter.com/p/how-warp-ships-2000-prs-a-month-with": {
     "created_at": "2026-09-21T16:51:40.996135+00:00",
@@ -2122,6 +2170,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "As B2B companies refound for AI, a core piece of advice is to make products cheaper, potentially much cheaper. While AI agents will use products far more than humans, they precisely measure costs and will reduce usage or switch to cheaper alternatives if prices are too high. Lower unit prices can lead to significantly increased agent usage, resulting in greater overall contract value."
+  },
+  "https://www.saastr.com/im-done-investing-in-ai-that-just-steals-software-budget-show-me-deals-2x-bigger-than-the-pre-ai-incumbents/": {
+    "created_at": "2026-12-08T00:24:43.342235+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr Fund will no longer invest in agentic B2B companies unless their products unlock budgets significantly larger than traditional software line items. To secure these investments, founders must target funds previously used for headcount, agencies, or outsourced BPO, resulting in deal sizes that are at least double those of pre-AI incumbents."
   },
   "https://www.saastr.com/intuit-sells-mailchimp-for-3-68-billion-30-cents-on-the-dollar-2-9x-revenue-0-growth-and-the-biggest-deal-yet-for-bending-spoons/": {
     "created_at": "2026-11-20T19:00:21.350426+00:00",

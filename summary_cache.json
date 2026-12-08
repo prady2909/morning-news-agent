@@ -899,6 +899,12 @@
     "prompt_version": 1,
     "summary": "Molly Graham, with experience helping organizations navigate growth and change, discusses topics related to the tech industry and AI. The conversation covers why her \"give away your Legos\" career advice is outdated in an AI world, and the grief, loneliness, and burnout currently in the tech industry. It also explores differences in delegating to AI versus humans, the fear of AI job displacement, and effective management strategies."
   },
+  "https://www.lennysnewsletter.com/p/the-management-training-you-never": {
+    "created_at": "2026-12-08T22:15:09.499524+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Most new managers receive little to no formal training when transitioning from individual contributors to leadership roles. Employee surveys indicate that managers are a key driver of job satisfaction, yet nearly half of workers rate their managers as ineffective. A diagnostic tool called the Management Prism helps leaders assess core competencies such as running 1:1s, delivering feedback, and managing team performance."
+  },
   "https://www.lennysnewsletter.com/p/the-playbook-for-building-high-talent": {
     "created_at": "2026-08-10T11:48:36.943307+00:00",
     "model": "gemini-2.5-flash",
@@ -1114,6 +1120,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Indian founders are increasingly moving to the US for AI opportunities and to learn about the US market. Following this trend, Indian VC firms are also expanding their presence in the Bay Area, opening offices and hiring executives. This comes after Indian VCs made over a hundred investments in US-based companies over the past two years."
+  },
+  "https://www.newcomer.co/p/inference-providers-move-to-invest": {
+    "created_at": "2026-12-08T22:15:34.887141+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Inference providers are increasingly considering purchasing their own GPU clusters as neoclouds demand upfront payments of 50% or more on contracts. This shift is driven by a rising cost of capital and changing economic conditions, forcing inference companies to spend heavily on capacity and hardware rather than focusing solely on software and teams."
   },
   "https://www.newcomer.co/p/introducing-newcomers-vc-sentiment": {
     "created_at": "2026-09-23T15:21:57.183416+00:00",
@@ -1342,6 +1354,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Runway is a world model company known for releasing the first commercial video generation model. The company is advancing World Models that learn by observing video data to simulate pixels. These models are applied across diverse areas like real-time interfaces, robotics, and operating systems, all stemming from a common frame prediction backbone."
+  },
+  "https://www.notboring.co/p/the-shape-of-cars-to-come": {
+    "created_at": "2026-12-08T22:16:04.597716+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The source text is too thin to summarize meaningfully."
   },
   "https://www.notboring.co/p/weekly-dose-of-optimism-202": {
     "created_at": "2026-07-17T12:12:00.847721+00:00",
@@ -2621,6 +2639,12 @@
     "prompt_version": 1,
     "summary": "AI products face a pricing challenge where a small percentage of users, often 1%, drive 50% to 75% of total AI costs. This power law distribution for costs, combined with existing value distribution, impacts gross margins for companies with flat pricing models. Solutions involve implementing pricing models to capture value and using cost guardrails, such as fair usage limits, to manage heavy user consumption."
   },
+  "https://www.saastr.com/the-incredibly-shrinking-headcount-microsoft-meta-cloudflare-and-more/": {
+    "created_at": "2026-12-08T22:15:47.469942+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Major technology companies including Microsoft, Meta, Cloudflare, Intuit, Snap, and Amazon have recently reduced their headcounts by 10% to 27% while experiencing double-digit revenue growth. These reductions coincide with rising revenue-per-employee metrics and increased integration of AI tools and agents across the industry."
+  },
   "https://www.saastr.com/the-keepers-the-employees-to-never-let-go-even-if-you-have-to-invent-a-role/": {
     "created_at": "2026-09-27T15:33:39.275233+00:00",
     "model": "gemini-2.5-flash",
@@ -2950,6 +2974,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Product teams are leveraging AI to deliver faster, yet their outcomes are not improving. This phenomenon, known as the \"AI Productivity Paradox,\" has been recognized by people from across the industry. The business world is grappling with this paradox."
+  },
+  "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/": {
+    "created_at": "2026-12-08T22:15:22.166334+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Y Combinator has released its 2027 application deadlines and Demo Day dates for founders, investors, and the broader community. Applications are reviewed on a rolling basis, and founders can apply at ycombinator.com/apply."
   },
   "https://www.ycombinator.com/blog/how-alex-lee-became-the-first-engineer-at-magic-patterns/": {
     "created_at": "2026-10-28T17:04:03.570173+00:00",

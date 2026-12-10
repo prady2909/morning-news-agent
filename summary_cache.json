@@ -107,6 +107,12 @@
     "prompt_version": 1,
     "summary": "This advice on sponsoring B2B creators details why and when to work with them, and offers guidance on how to do so effectively. Creators can provide a halo effect, speak an audience's language, and extend marketing teams, especially for amplifying messages or testing new ideas. Recommendations include selecting creators who genuinely like the company or product, treating outreach like an interview, and writing briefs that inspire rather than prescribe."
   },
+  "https://newsletter.mkt1.co/p/invisible-products-part-1": {
+    "created_at": "2026-12-10T01:20:35.162484+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The MKT1 newsletter explores strategies for marketing B2B products that are \"invisible\" to customers, a challenge that will grow as AI agents handle more discovery and purchasing tasks. Examining six historical case studies—Intel, Tyvek HomeWrap, EpiPen, Tupperware, Nathan's Famous, and Cuties—the text highlights how companies built recognizable brands when their underlying products went unseen."
+  },
   "https://newsletter.mkt1.co/p/marketing-job-posts": {
     "created_at": "2026-10-20T15:34:52.980775+00:00",
     "model": "gemini-2.5-flash",
@@ -700,6 +706,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Alex Cornell, a design director at Meta, leads the design for Muse, Meta's consumer AI agent. He has built a thoughtful agent interface featuring a custom avatar, a three-layer status display, a personalized ideas surface, and a generative feed, designed to feel like messaging. Muse can also turn Instagram saves into a shopping catalog and track golf games."
+  },
+  "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company": {
+    "created_at": "2026-12-10T01:20:22.252441+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "In this podcast episode, Metaview CTO Nick Mayhew discusses how the company transitioned its internal tracking from a master spreadsheet to an analytics database using Claude Code, allowing employees to query live company data in plain English. He also demonstrates Metaview's internal Slack coding agent, Rook, which has achieved over 3,500 sessions and 1,600 merged PRs."
   },
   "https://www.lennysnewsletter.com/p/how-openai-uses-chatgpt-sites-live": {
     "created_at": "2026-10-05T19:32:51.626345+00:00",
@@ -2117,6 +2129,12 @@
     "prompt_version": 1,
     "summary": "A prospect who had signaled interest in a potential six-figure deal received generic sales outreach lacking customization or research. The vendor's emails failed to address specific needs or show how they could improve upon the prospect's current provider. This approach is described as wasting valuable leads and disqualifying the vendor, even when tools exist to create tailored communication."
   },
+  "https://www.saastr.com/how-agents-churn-differently-than-humans-they-pick-before-anyone-shops-leave-without-telling-you-and-rarely-come-back/": {
+    "created_at": "2026-12-10T01:21:01.237209+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "When AI agents handle B2B software purchasing, they bypass traditional human evaluation processes and select vendors instantly. These agents cannot be retained through human-centric relationship tactics like dining or discounts, and they often churn without notice if technical issues or major price hikes occur. Conversely, once an agent successfully adopts and integrates a tool, it tends to remain loyal and rarely switches providers."
+  },
   "https://www.saastr.com/how-do-you-pull-your-saas-competitors-customers-to-your-saas-instead/": {
     "created_at": "2026-07-31T12:59:02.334340+00:00",
     "model": "gemini-2.5-flash",
@@ -2152,6 +2170,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "SaaStr utilizes Muse for go-to-market tasks that their main agent, 10K, cannot perform due to its lack of a browser and scheduling capabilities. Muse provides a virtual machine, its own browser, and cron, allowing it to handle recurring web-based work and one-off research projects. These jobs include tasks like identifying competitors from customer lists, conducting AEO audits logged out, and monitoring competing events' sponsor pages daily."
+  },
+  "https://www.saastr.com/hubspot-charges-10-a-meeting-ours-cost-514-and-10k-took-1600-hours-to-build-the-agents-020/": {
+    "created_at": "2026-12-10T01:20:48.066932+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr's AI show discusses how the company uses 21 AI agents and 3 humans to run its business, noting that building their AI VP of Revenue, 10K, required over 1,600 hours of work. The show also highlights that their AI agents successfully closed their fiscal year books in a single day, and that their inbound lead-generation agent currently costs about $514 per meeting."
   },
   "https://www.saastr.com/hubspot-is-refounding-as-the-customer-harness-company-heres-what-that-means-for-us-right-now-in-november-2026/": {
     "created_at": "2026-11-15T17:36:50.759788+00:00",
@@ -2728,6 +2752,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Future sales organizations are becoming smaller, more senior, and AI-native. They focus on pipeline humans previously wrote off, allow buyers who don't need a rep to close on their own, and are ready for buyers that are software rather than people. Compensation and hiring practices must be rebuilt to align with these changes."
+  },
+  "https://www.saastr.com/tokens-up-52x-spend-up-just-8-4x-5-big-learnings-from-the-latest-openrouter-ai-report/": {
+    "created_at": "2026-12-10T01:21:13.958356+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "OpenRouter's State of AI 2026 report reveals that paid token usage grew 52× while total spend increased by 8.4×, driven by an 84% drop in the price per token. Agents accounted for 79% of all tokens by November, and 84% of tokens went to models less than three months old."
   },
   "https://www.saastr.com/top-10-learnings-from-databricks-cro-ron-gabrisko-on-scaling-sales-from-under-1m-to-a-200b-company/": {
     "created_at": "2026-11-11T18:26:37.079894+00:00",

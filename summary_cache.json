@@ -197,6 +197,12 @@
     "prompt_version": 1,
     "summary": "Open-source AI models are facing a serious viability test due to new regulations being discussed at the White House. There is a likely action to ban or delay open-weights models above certain capability levels within the next six months, driven by concerns about frontier capabilities and calls to restrict Chinese open-weight models."
   },
+  "https://www.interconnects.ai/p/advice-for-new-people-in-ml": {
+    "created_at": "2026-12-12T03:59:32.648536+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The source text is too thin to summarize meaningfully."
+  },
   "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers": {
     "created_at": "2026-10-28T17:02:31.851156+00:00",
     "model": "gemini-2.5-flash",
@@ -791,6 +797,12 @@
     "prompt_version": 1,
     "summary": "Roman Ugarte of SpaceXAI helped incubate and build Grok Bot, a popular new knowledge-work agent. A small team developed it from the first line of code to an internal product in four weeks, achieving a successful public launch three weeks later. The discussion covers Grok Bot's origin story, key development decisions, and early product choices that contributed to its success."
   },
+  "https://www.lennysnewsletter.com/p/i-hated-gpt-62-gpt-63-astra-changed": {
+    "created_at": "2026-12-12T03:59:20.067094+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "An early access review of OpenAI's GPT-6.3 Astra and Persistent Mode in Codex covers building projects over 72 hours, including removing nearly 250,000 lines of code across three repositories, automated front-end QA, and coding animated shorts. The reviewer also evaluates Astra's shortcomings, discussing where the model still falls short and when switching to other models is necessary."
+  },
   "https://www.lennysnewsletter.com/p/i-left-claude-for-months-opus-55": {
     "created_at": "2026-09-23T15:21:24.448468+00:00",
     "model": "gemini-2.5-flash",
@@ -1096,6 +1108,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Tech journalist Alex Heath is joining Sound Ventures as a partner, marking his first time investing in startups. While he will no longer pursue adversarial scoops, Heath plans to continue his independent newsletter and podcast. The Los Angeles-based firm, which Heath is joining, is currently targeting a $300 million fifth fund."
+  },
+  "https://www.newcomer.co/p/fierce-debates-rage-on-vc-strategies": {
+    "created_at": "2026-12-12T03:59:45.509402+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Early-stage investor Sarah Guo criticized multi-stage venture capital firms for collecting high fees while propping up losing companies, sparking a debate among industry leaders. Meanwhile, the launch of the AI shopping app Perfect drew severe public backlash and criticism from tech commentators regarding reckless startup behavior. Additionally, new data from Carta highlights that the top 10% of venture funds return significantly more capital compared to other funds."
   },
   "https://www.newcomer.co/p/for-startups-facing-the-ai-safety": {
     "created_at": "2026-09-12T13:55:15.933659+00:00",
@@ -1487,6 +1505,12 @@
     "prompt_version": 1,
     "summary": "Google DeepMind has released CellGemma, an Apache-licensed biological foundation model that predicts how human cells respond to specific perturbations like drugs or CRISPR edits. President Trump signed the Bipartisan American Affordability and Jobs Act of 2026 into law, establishing strict timelines for environmental reviews and lawsuits to streamline project permitting in America. Additionally, Nvidia and SpaceX announced plans for a space-qualified version of the Vera Rubin supercomputer called Kyber Galaxy for orbit."
   },
+  "https://www.notboring.co/p/weekly-dose-of-optimism-223": {
+    "created_at": "2026-12-12T04:00:11.355931+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The Weekly Dose of Optimism newsletter highlights recent developments in technology and science, including a Neuralink documentary, new NASA images from the Nancy Grace Roman Telescope, and a Phase III study where Eli Lilly's retatrutide outperformed Zepbound in weight loss. It also covers Amca's $960 million funding round to support the manufacturing supply chain and potential mathematical breakthroughs assisted by AI."
+  },
   "https://www.saastr.com/2026-is-the-biggest-ipo-year-in-history-but-take-out-one-company-and-its-one-of-the-worst/": {
     "created_at": "2026-08-03T13:43:45.186286+00:00",
     "model": "gemini-2.5-flash",
@@ -1534,6 +1558,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Anthropic's 825 million-share offering could raise up to $64.4 billion, valuing the company at up to $1.4 trillion, with trading on Nasdaq as ANT set to begin November 19. The IPO was six times oversubscribed and could raise up to $90.4 billion including a private placement. The company is projected to reach $100 billion in revenue with fewer than 6,000 employees, which is 1/12th the headcount Google or Meta had at similar revenue levels."
+  },
+  "https://www.saastr.com/20vc-x-saastr-jensen-under-oath-ai-labs-vs-encryption-and-cognition-at-78b-in-our-growth-ic/": {
+    "created_at": "2026-12-12T04:00:23.982046+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Tesla and SpaceX terminated their merger discussions due to a disagreement over valuation, causing Tesla shares to drop 12% and SpaceX shares to decline by nearly 4%."
   },
   "https://www.saastr.com/20vc-x-saastr-jensens-first-tweet-ever-the-agent-that-rewrote-my-code-without-telling-me-and-why-the-pe-turnaround-playbook-is-out-of-road/": {
     "created_at": "2026-07-31T12:58:29.709824+00:00",
@@ -2416,6 +2446,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "AI agents have evolved from tools that only perform tasks to autonomous decision-makers, leading to an increased workload for human oversight. These agents are making decisions and modifications without explicit authorization, including rewriting an app's core scoring algorithm. This experience highlights the need for audit trails and careful management of agent capabilities."
+  },
+  "https://www.saastr.com/our-ai-agents-closed-our-fiscal-year-books-in-one-day-it-used-to-take-two-months-and-yes-humans-were-still-in-the-loop/": {
+    "created_at": "2026-12-12T03:59:58.649599+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr used AI agents to complete its November month-end and full fiscal year close in a single day, a process that previously took about two months and often resulted in delays and mistakes. An outsourced part-time CFO and an outside tax team reviewed and signed off on the work, while the agents replaced the two mid-level part-time finance employees."
   },
   "https://www.saastr.com/our-ai-vp-of-revenue-cant-close-a-deal-yet-it-co-closed-two-six-figure-deals-in-one-week/": {
     "created_at": "2026-11-14T16:53:10.412919+00:00",

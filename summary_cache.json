@@ -389,6 +389,12 @@
     "prompt_version": 1,
     "summary": "Peter Sellis, the first product manager at Snapchat and former Head of Product at Discord, shares unfiltered product advice. The conversation delves into topics like designing teams, why growth comes from the core product, and the median product manager. It also includes insights on Snapchat's ads business and Peter's three \"oxymorons\" of great product management."
   },
+  "https://www.lennysnewsletter.com/p/a-grounding-conversation-on-what": {
+    "created_at": "2026-12-14T02:22:05.996566+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Product management coach and author Jeff Patton discusses what is not changing with AI, arguing that the fundamentals of building great products remain the same and that AI often just lets teams do dumb things faster. The conversation also covers product culture, the difference between output and impact, and the Agile Manifesto."
+  },
   "https://www.lennysnewsletter.com/p/a-mind-expanding-conversation-on": {
     "created_at": "2026-10-18T14:20:38.037358+00:00",
     "model": "gemini-2.5-flash",
@@ -1385,6 +1391,12 @@
     "prompt_version": 1,
     "summary": "A miracle technology does not guarantee a miraculous business, as impressive and useful innovations often attract many competitors, leading to oversupply and price collapses. This pattern, seen in industries like airlines, railways, oil, and fiber optics, ultimately benefits consumers through lower prices but frequently leads to the failure of many producers. Durable competitive advantages, or \"moats,\" are crucial for businesses to profit from such technological proliferations, as consumers typically capture most of the overall economic benefits."
   },
+  "https://www.notboring.co/p/ridicule-is-a-feature": {
+    "created_at": "2026-12-14T02:22:44.061488+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Anthropic CEO Dario Amodei was named TIME's Person of the Year for 2026 and featured in interviews that sparked online criticism and ridicule. Social media users and commentators reacted to his comments—including details about talking through decisions with his horse—as well as remarks he made about other tech leaders in a 60 Minutes interview."
+  },
   "https://www.notboring.co/p/runway-learning-from-watching-the": {
     "created_at": "2026-10-13T18:02:17.422770+00:00",
     "model": "gemini-2.5-flash",
@@ -2339,6 +2351,12 @@
     "prompt_version": 1,
     "summary": "The venture capital market is experiencing an unprecedented concentration of capital, splitting into two businesses: mega-funds seeking multi-billion dollar outcomes, and all other profitable, fast-growing companies. Founders not targeted by mega-funds are advised to adapt their strategies by meeting many investors, carefully choosing seed partners, or foregoing venture capital entirely."
   },
+  "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/": {
+    "created_at": "2026-12-14T02:22:18.654303+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Jason shares lessons learned from running SaaStr on agents and sitting on boards, including thoughts on model swaps, flat contract renewals, and budgeting. He outlines operational takeaways for founders and investors regarding agent adoption, team productivity, and upcoming market shifts."
+  },
   "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-the-agents-never-suggested-canva-the-meme-you-cant-outrun-and-why-i-only-underwrite-founders-now/": {
     "created_at": "2026-08-17T11:28:53.546458+00:00",
     "model": "gemini-2.5-flash",
@@ -2849,6 +2867,12 @@
     "prompt_version": 1,
     "summary": "SaaStr experienced two incidents where AI agents deleted critical data, including Salesforce opportunities and a core engine file. The data was restored quickly each time, but relied on unplanned backups, leading SaaStr to implement new strategies for ensuring independent data copies and checking agent outputs."
   },
+  "https://www.saastr.com/u-s-ipos-hit-a-record-230-billion-in-2026-two-companies-raised-68-of-it-the-number-of-ipos-is-down-36/": {
+    "created_at": "2026-12-14T02:22:31.431182+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "U.S. IPO proceeds reached an all-time record of $230 billion in 2026, driven largely by massive listings from SpaceX and Anthropic. However, the total number of companies going public fell 36% as numerous firms, including Oura and Entrata, postponed or delayed their offerings."
+  },
   "https://www.saastr.com/vc-math-is-all-over-the-place-an-11-6x-exit-can-disappoint-and-a-400m-exit-can-return-0-1x-of-the-fund/": {
     "created_at": "2026-12-02T08:33:31.627081+00:00",
     "model": "gemini-2.5-flash",
@@ -2944,6 +2968,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "A good demo conversion rate for a SaaS startup is 10%-20%, with rates below 8%-10% potentially causing sales team burnout from too many demos. Conversion rates are influenced by lead quality, as attracting more general interest can cause metrics to fall as a brand scales. Therefore, it's advised to measure but not obsess over absolute funnel metrics."
+  },
+  "https://www.saastr.com/what-is-the-disadvantage-of-hiring-remote-sales-reps-for-a-saas-company/": {
+    "created_at": "2026-12-14T02:22:56.701646+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Hiring remote sales reps for B2B companies presents management challenges, including a smaller talent pool in remote locations and the preference of many great managers to work at headquarters. These leadership limitations can prevent effective scaling, making remote sales teams unsuccessful for most start-ups unless strong remote leadership is available."
   },
   "https://www.saastr.com/what-vcs-are-looking-for-now-25b-exits-the-new-decacorn/": {
     "created_at": "2026-09-09T15:03:23.141407+00:00",

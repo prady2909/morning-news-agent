@@ -11,6 +11,12 @@
     "prompt_version": 1,
     "summary": "The text contrasts conventional \"high agency\"—taking individual ownership over circumstances rather than blaming them—with an ecological perspective where individuals and their environment are mutually constitutive. Instead of viewing agency as asserting the will against the world or acting independently, this alternative view sees agency as realized *through* our ongoing engagement, relationships, and environment."
   },
+  "https://cutlefish.substack.com/p/tbm-456-making-sense-of-our-differences": {
+    "created_at": "2026-12-15T08:21:49.742732+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The publication discusses how workplaces often rely on reductive labels and assessments rather than acknowledging human complexity, personality traits, and neurodiversity. It includes an invitation to a free community event on Thursday, December 17, featuring small-group discussions to explore these ideas."
+  },
   "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai": {
     "created_at": "2026-12-08T00:24:27.650342+00:00",
     "model": "gemini-2.5-flash",
@@ -52,6 +58,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "ClickUp's growth operations principal, Andy Cabasso, focuses on improving internal tools and workflows to prevent pipeline leaks and increase lead conversion without spending more on marketing. By implementing a daily pipeline recovery workflow and a speed-to-lead scoreboard, his team successfully lifted their lead-to-opportunity conversion rate by 25%."
+  },
+  "https://knowledge.gtmstrategist.com/p/differentiate-b2b-product-ai": {
+    "created_at": "2026-12-15T08:22:19.828182+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Businesses are facing a challenge with product differentiation due to the widespread availability of AI, which has made code and generic messaging easier to copy. To stand out, companies are advised to evaluate their hard-to-copy moats, develop strategic narratives using customer insights, and test messaging with both synthetic personas and real humans."
   },
   "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch": {
     "created_at": "2026-08-16T11:22:13.444086+00:00",
@@ -191,6 +203,12 @@
     "prompt_version": 1,
     "summary": "Enterprises are increasingly adopting open models due to budget constraints, with AT&T shifting 40% of its AI usage to them and targeting 70%. Ollama CEO Jeffrey Morgan notes that Ollama now serves 9 million developers and 85% of the Fortune 500. Morgan forecasts that 90% of everyday AI tasks will run locally within a year."
   },
+  "https://thegtmnewsletter.substack.com/p/the-best-advice-leaders-have-ever": {
+    "created_at": "2026-12-15T08:22:06.734348+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Business leaders shared some of the best advice they have received, covering topics like hiring, commitments, leadership styles, and managing time. The guidance ranges from setting high goals and managing expectations to focusing on personal control and intentional relationships."
+  },
   "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my": {
     "created_at": "2026-08-11T11:46:39.291371+00:00",
     "model": "gemini-2.5-flash",
@@ -274,6 +292,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "DeepSeek has released two new iterations of its V4.1 Flash model, now available in a 552B-A16B size. These models support image inputs and are noted for their strong performance at a small price. They are released under the MIT license, continuing DeepSeek's trend of permissive licensing."
+  },
+  "https://www.interconnects.ai/p/latest-open-artifacts-26-new-deepseek": {
+    "created_at": "2026-12-15T08:22:45.882104+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "A new wave of anti-open source AI regulation is emerging, highlighted by federal proposals like the SAFE AI and TRACE Acts, alongside administration bans on DeepSeek models for DoD contractors. Meanwhile, several new open-weight models have been released, including DeepSeek-V4.1-Flash-1214, Thinking Machines' Inkling-2 models, and Qwen4-35B-A3B."
   },
   "https://www.interconnects.ai/p/lessons-from-the-hacks": {
     "created_at": "2026-08-10T11:48:53.215578+00:00",
@@ -2278,6 +2302,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "SaaStr Fund will no longer invest in agentic B2B companies unless their products unlock budgets significantly larger than traditional software line items. To secure these investments, founders must target funds previously used for headcount, agencies, or outsourced BPO, resulting in deal sizes that are at least double those of pre-AI incumbents."
+  },
+  "https://www.saastr.com/introducing-saastr-ai-connect-20000-matches-and-intros-a-week-250000-saastr-execs-and-double-opt-in-only/": {
+    "created_at": "2026-12-15T08:22:58.590307+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr AI Connect is a new platform that generates over 20,000 weekly matches and double opt-in introductions for CEOs and executives. The tool draws from a database of over 250,000 SaaStr members to connect leaders with candidates for hiring or peers for networking, utilizing automated rules and AI models."
   },
   "https://www.saastr.com/intuit-sells-mailchimp-for-3-68-billion-30-cents-on-the-dollar-2-9x-revenue-0-growth-and-the-biggest-deal-yet-for-bending-spoons/": {
     "created_at": "2026-11-20T19:00:21.350426+00:00",

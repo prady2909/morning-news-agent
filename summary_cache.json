@@ -1397,6 +1397,12 @@
     "prompt_version": 1,
     "summary": "Geopolitical conflicts in the Middle East and rising interest rates are increasingly threatening the funding for the AI build-out, though the frenzied AI trade has not slowed much yet. Middle Eastern wealth funds are largely continuing to invest heavily in AI despite declining oil revenues, but geopolitical risks, such as drone attacks on data centers, are making development more expensive. Rising interest rates further contribute to the increased cost of financing data center infrastructure."
   },
+  "https://www.newcomer.co/p/westbridge-capital-bets-1-billion": {
+    "created_at": "2026-12-16T20:11:20.231545+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "WestBridge Capital is committing at least $1 billion to back Indian-origin founders of artificial intelligence companies in the United States. Co-founder Sumir Chadha plans to raise the funds from limited partners and by reducing stakes in older investments to deploy the capital in the coming months. The firm aims to expand its US AI portfolio from approximately 10 companies to 30."
+  },
   "https://www.notboring.co/p/ai-is-oil-not-god": {
     "created_at": "2026-07-26T12:05:04.809835+00:00",
     "model": "gemini-2.5-flash",
@@ -2369,6 +2375,12 @@
     "prompt_version": 1,
     "summary": "SaaStr built an AI revenue operations agent named 10K that runs most of its revenue operations for under $100 a month, helping reduce its staff to three humans and 21 agents while revenue increased 72% year over year. Creating the system required over 1,600 hours of work—mostly by Chief AI Officer Amelia Lerutte—spent primarily on daily usage, training, and verification rather than coding. The authors advise other companies to buy existing tools when possible, noting that reproducing such a system requires a significant, full-time time investment from a top-tier team member."
   },
+  "https://www.saastr.com/its-time-for-the-annual-contract-to-die-its-the-age-of-agents/": {
+    "created_at": "2026-12-16T20:11:33.138169+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "B2B vendors are challenged to adopt monthly pricing by default in 2027 to accommodate AI agents, which are increasingly driving software purchasing, testing, and deployment decisions. Annual contracts create friction for agents with daily budgets and hide customer churn until renewal, whereas monthly pricing provides immediate usage feedback."
+  },
   "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-a-72-cost-drop-on-our-own-app-the-100m-acquisition-bar-and-doordashs-third-competitor/": {
     "created_at": "2026-11-09T21:21:36.890912+00:00",
     "model": "gemini-2.5-flash",
@@ -2927,6 +2939,12 @@
     "prompt_version": 1,
     "summary": "New VPs of Sales and CROs often make several avoidable mistakes in their first week on the job, which can lead to mis-hires. Common errors include not knowing the product cold, failing to start preparations before the official start date, and insisting on their own methods without first understanding existing successful strategies. Other mistakes involve not having reps lined up, not asking enough questions, not starting outbound outreach, and not being able to demo the product themselves."
   },
+  "https://www.saastr.com/top-5-learnings-from-the-100-fastest-growing-ai-companies-on-stripe-378-growth-142-countries-and-18-that-didnt-start-in-ai/": {
+    "created_at": "2026-12-16T20:11:46.784089+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Stripe published data on its 100 fastest-growing AI companies, comparing them to a broader group of over 3,500 AI companies based on payment volume from Q3 2025 through Q3 2026. The findings highlight five key learnings for B2B founders, including that the median top 100 company grew 378% and sold in 142 countries, while 18 of the top 100 companies originally started with non-AI products."
+  },
   "https://www.saastr.com/top-5-learnings-from-vercels-coo-10-sdrs-down-to-1-a-5k-a-year-lead-agent-and-93-of-support-cases-handled-by-ai/": {
     "created_at": "2026-11-06T17:50:58.313465+00:00",
     "model": "gemini-2.5-flash",
@@ -3226,6 +3244,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Vin Bui joined Nowadays, a San Francisco company using AI to plan corporate events, as its first full-time and technical hire. He approached his role like a technical founder, building engineering infrastructure from the ground up and developing features such as AI voice for hotel negotiations. As the company grew, his role evolved to triaging technical problems and collaborating with teammates while ensuring their autonomy."
+  },
+  "https://www.ycombinator.com/blog/introducing-the-2026-yc-top-100-companies/": {
+    "created_at": "2026-12-16T20:11:07.467716+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Y Combinator has released its 2026 Top 100 Companies list, featuring the most valuable private YC companies, alongside a new YC Hall of Fame for companies that have gone public or had significant acquisitions. The top 100 companies have a combined valuation exceeding $1.6 trillion and have created more than 57,000 jobs."
   },
   "https://www.ycombinator.com/blog/welcome-vivian-and-raphael/": {
     "created_at": "2026-10-02T16:33:44.608768+00:00",

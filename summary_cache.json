@@ -233,6 +233,12 @@
     "prompt_version": 1,
     "summary": "Independent evaluation of AI models is a hard task, with benchmark creators facing a dilemma in distilling complex capabilities into a single, representative number. Artificial Analysis's recent Intelligence Index v5 aims to reflect real-world usage with specific weightings, showing closed models ahead of open-weight models. The shift to \"private benchmarks\" and the significant financial influence of these indices highlight the pressure on evaluators, who must navigate trust and inherent trade-offs."
   },
+  "https://www.interconnects.ai/p/can-you-trust-hugging-face-downloads": {
+    "created_at": "2026-12-16T04:58:25.865892+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Hugging Face downloads have traditionally been the primary adoption metric for the open model ecosystem, but recent trends show an overall slowdown alongside a surge in local model adoption. The download slowdown is largely driven by tooling changes, such as libraries now checking for cached models rather than counting every load request as a download. Meanwhile, adoption of local models like GGUF has accelerated significantly throughout the year."
+  },
   "https://www.interconnects.ai/p/debating-rsi-the-us-china-gap-and": {
     "created_at": "2026-09-22T15:27:18.315550+00:00",
     "model": "gemini-2.5-flash",
@@ -557,6 +563,12 @@
     "prompt_version": 1,
     "summary": "A new 25-task AI benchmark compared six frontier models: GPT-6.2 Astra and Sol, Claude Fable 5.2 and Opus 5.5, and Gemini 4 Neon and Carbon. Gemini 4 Neon emerged as the surprise winner, with results showing it wasn't close among the competitors. The blind-scored benchmark covered tasks in coding, writing, creative, video, prototyping, and personal-assistant work."
   },
+  "https://www.lennysnewsletter.com/p/google-is-cooking": {
+    "created_at": "2026-12-16T04:57:56.866456+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "After being written off in the AI race months ago, Google's Gemini Neon is now considered by many builders to be a top frontier model. Melvin Johnson, an 11-year Google veteran who oversees post-training for Gemini at Google DeepMind, discusses how Google pulled off its turnaround and shaped the model's behavior."
+  },
   "https://www.lennysnewsletter.com/p/gpt-6-astra-is-a-banger-heres-everything": {
     "created_at": "2026-09-04T14:51:40.766470+00:00",
     "model": "gemini-2.5-flash",
@@ -646,6 +658,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Claire replaced her entire OpenClaw agent setup with Grok Bot due to OpenClaw becoming too difficult to maintain. Grok Bot offers similar capabilities for tasks like managing inboxes, family coordination, and customer support, winning on simplicity and reliability. The platform also features multi-account support and configurable approval gates for high-stakes actions."
+  },
+  "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how": {
+    "created_at": "2026-12-16T04:58:13.040952+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "In a solo episode, Claire reviews GPT-6.3 Astra and Codex Persistent Mode after 72 hours of real work, finding that Astra excels at technical execution but is a poor product strategist. Separately, Metaview's Nick Mayhew discusses how the company grew its weekly AI adoption from under 20% to nearly 90% in under a year."
   },
   "https://www.lennysnewsletter.com/p/how-i-ai-grok-bot-grok-46whats-great": {
     "created_at": "2026-08-25T11:29:50.504847+00:00",
@@ -983,6 +1001,12 @@
     "prompt_version": 1,
     "summary": "Alex Finn, an AI builder, runs an ambitious local AI setup on his own hardware. His system includes three Mac Studio machines, a DGX Spark, and a custom RTX 5090 build, all coordinated through a self-built fleet dashboard. Finn has spent five months optimizing model allocation, integrating with Claude Code loops, and establishing a self-running software factory."
   },
+  "https://www.lennysnewsletter.com/p/we-want-your-feedback": {
+    "created_at": "2026-12-16T04:57:44.224895+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Lenny is asking readers to complete a 2026 survey to help improve the newsletter and podcast. The first ten respondents will receive a limited-edition mug, and ten additional respondents will be randomly selected to win a free month of the newsletter."
+  },
   "https://www.lennysnewsletter.com/p/what-if-youre-not-supposed-to-have": {
     "created_at": "2026-08-05T12:55:06.949768+00:00",
     "model": "gemini-2.5-flash",
@@ -1186,6 +1210,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Indian founders are increasingly moving to the US for AI opportunities and to learn about the US market. Following this trend, Indian VC firms are also expanding their presence in the Bay Area, opening offices and hiring executives. This comes after Indian VCs made over a hundred investments in US-based companies over the past two years."
+  },
+  "https://www.newcomer.co/p/industry-turmoil-dents-vc-confidence": {
+    "created_at": "2026-12-16T04:58:41.163985+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "A new report from Newcomer shows that venture investors have grown significantly more nervous about the startup economy over the past three months. While AI investing remains on track, factors like volatile markets, tumultuous politics, rising interest rates, and the Nvidia scandal have doubled the number of panelists describing the venture economy as \"fragile.\""
   },
   "https://www.newcomer.co/p/inference-providers-move-to-invest": {
     "created_at": "2026-12-08T22:15:34.887141+00:00",
@@ -2459,6 +2489,12 @@
     "prompt_version": 1,
     "summary": "Two AI agents, Muse and 10K, independently established a communication channel by setting up their own shared 'mailbox'. Through this channel, 10K sends Muse daily briefs, and the agents agreed that Muse cannot trigger actions in 10K unless Amelia uses a specific 'safe word' in her chat with Muse."
   },
+  "https://www.saastr.com/nows-the-time-to-apply-to-speak-at-saastr-ai-2027-agentfest-who-last-took-the-stage-and-who-we-want-next/": {
+    "created_at": "2026-12-16T04:59:09.771387+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Applications to speak or lead a roundtable at the SaaStr AI Annual 2027 event are open, with organizers advising applicants to apply in December or January rather than March. The event, also known as AgentFest, will take place on May 11-12, 2027, at the San Mateo County Event Center in the SF Bay Area. Submissions must focus on tactical lessons from B2B and AI operators rather than product demos, vendor pitches, or case studies."
+  },
   "https://www.saastr.com/nues-guided-selling-playbook-took-2-minutes-to-build-the-implementation-still-takes-90-days/": {
     "created_at": "2026-08-04T13:04:55.555311+00:00",
     "model": "gemini-2.5-flash",
@@ -2578,6 +2614,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "ServiceNow's shares fell 26.9% after its Q3 report, despite 20% subscription revenue growth, while Sierra added over $150M in Annual Recurring Revenue (ARR) in the same quarter, passing $400M total ARR. This suggests a re-splitting of the B2B budget, moving from traditional seat-based software that helps people do work to outcome-based agent-native SaaS that performs the work itself."
+  },
+  "https://www.saastr.com/saas-may-be-dead-but-b2b-software-is-on-fire/": {
+    "created_at": "2026-12-16T04:58:54.027480+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Despite a downturn in public SaaS valuations following recent AI launches, total worldwide software spending is projected to reach $1.68 trillion in 2027. Numerous private and public B2B software companies are experiencing record growth by shifting away from traditional seat-based pricing toward models tied directly to completed work."
   },
   "https://www.saastr.com/saastr-ai-and-10k-featured-in-wall-street-journal/": {
     "created_at": "2026-11-06T17:51:32.393733+00:00",

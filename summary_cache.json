@@ -1,4 +1,10 @@
 {
+  "https://aprildunford.substack.com/p/taste-postioning-and-your-point-of": {
+    "created_at": "2026-12-17T17:07:56.502748+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "In technology circles, \"taste\" refers to a professional discernment based on experience that is currently difficult for AI to replicate. Because taste is hard to communicate, it makes company positioning tricky. Great positioning requires clearly explaining the taste and product choices behind what was built."
+  },
   "https://blog.eladgil.com/p/ai-is-making-capital-and-labor-interchangeable": {
     "created_at": "2026-12-05T19:08:21.274386+00:00",
     "model": "gemini-2.5-flash",
@@ -64,6 +70,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Businesses are facing a challenge with product differentiation due to the widespread availability of AI, which has made code and generic messaging easier to copy. To stand out, companies are advised to evaluate their hard-to-copy moats, develop strategic narratives using customer insights, and test messaging with both synthetic personas and real humans."
+  },
+  "https://lg.substack.com/p/agency-in-the-age-of-agents": {
+    "created_at": "2026-12-17T17:07:36.793025+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "As AI agents take on more daily work, agency can be understood as a mindset defined by awareness of choices and attribution. A Choice Matrix framework demonstrates how agency involves recognizing that choices are present and that actions come from oneself rather than being forced by others. Recognizing this personal choice helps avoid resentment and connects human agency to individual wants and desires."
   },
   "https://magazine.sebastianraschka.com/p/ai-detector-from-scratch": {
     "created_at": "2026-08-16T11:22:13.444086+00:00",
@@ -196,6 +208,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Growth and marketing professionals must balance leveraging AI for repetitive and technical tasks while avoiding outsourcing the critical thinking needed to develop personal judgment. By using AI to handle easier responsibilities, professionals can concentrate on asking insightful questions, exercising creativity, and focusing on intellectually challenging work. Additionally, AI is transforming how growth teams are structured, placing a higher premium on adaptability, intellectual curiosity, and the ability to work alongside AI rather than relying on specific platform knowledge."
+  },
+  "https://thegtmengineer.substack.com/p/custom-sales-os-infra-rep-adoption": {
+    "created_at": "2026-12-17T17:08:12.866695+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Nico Druelle, founder of the GTM engineering agency The Revenue Architects, discusses building custom sales operating systems, leveraging code and agents for client work, and driving internal tool adoption. The episode also covers strategies for running competitor campaigns, curating intent signals, and details sponsor Sumble's graph-based GTM data platform."
   },
   "https://thegtmnewsletter.substack.com/p/open-model-adoption-jeffrey-morgan-ollama": {
     "created_at": "2026-12-08T00:24:01.534898+00:00",

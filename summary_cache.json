@@ -1097,6 +1097,12 @@
     "prompt_version": 1,
     "summary": "Dual valuation deals are increasingly common in funding rounds, particularly during the current AI frenzy. This practice sees prestige firms receiving significantly better prices than other investors within essentially the same funding round. While some view it as reflecting market reality for influential investors, critics describe such structures as problematic and deceptive, with some investors reporting them as pervasive."
   },
+  "https://www.newcomer.co/p/ai-industry-powers-through-nvidia": {
+    "created_at": "2026-12-18T16:38:34.255612+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Commerce Secretary Howard Lutnick defended the flow of Nvidia chips to China during congressional testimony, while Nvidia faces ongoing scrutiny regarding its operations and lobbying efforts. Despite these political and financial headwinds, AI stocks and the broader market experienced a strong surge. Meanwhile, data labeling startup Mercor faces customer work pauses and congressional scrutiny following a cyber attack and China-related allegations."
+  },
   "https://www.newcomer.co/p/anduril-investor-mvp-ventures-eyes": {
     "created_at": "2026-10-21T15:52:07.293870+00:00",
     "model": "gemini-2.5-flash",
@@ -1409,6 +1415,12 @@
     "prompt_version": 1,
     "summary": "Anthropic mathematician Levent Alpöge announced that he proved the Riemann hypothesis with the help of Claude. The machine proof has been validated by academic experts and certifying bodies. This achievement has led to differing opinions on AI's future capabilities, with some seeing it as a sign of superintelligence and others viewing Claude as a tool."
   },
+  "https://www.newcomer.co/p/vcs-push-ai-investment-agents-amid": {
+    "created_at": "2026-12-18T16:39:33.535562+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Venture capital firms are backing a new wave of startups focused on agentic stock trading and financial planning, such as Catalyst, Supertake, and Yoshi. These companies aim to help individuals use daily life observations to build investment theses and compete with institutional money managers. However, other investors express moral unease over the apps, warning that a level playing field could expose inexperienced retail investors to significant risk."
+  },
   "https://www.newcomer.co/p/war-in-the-middle-east-and-rising": {
     "created_at": "2026-09-18T14:49:28.779507+00:00",
     "model": "gemini-2.5-flash",
@@ -1606,6 +1618,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The Weekly Dose of Optimism newsletter highlights recent developments in technology and science, including a Neuralink documentary, new NASA images from the Nancy Grace Roman Telescope, and a Phase III study where Eli Lilly's retatrutide outperformed Zepbound in weight loss. It also covers Amca's $960 million funding round to support the manufacturing supply chain and potential mathematical breakthroughs assisted by AI."
+  },
+  "https://www.notboring.co/p/weekly-dose-of-optimism-224": {
+    "created_at": "2026-12-18T16:39:10.105861+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The text is too long and covers too many varied substories to summarize meaningfully in a few sentences."
   },
   "https://www.saastr.com/2026-is-the-biggest-ipo-year-in-history-but-take-out-one-company-and-its-one-of-the-worst/": {
     "created_at": "2026-08-03T13:43:45.186286+00:00",
@@ -2326,6 +2344,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The author signed up for over 30 APIs this year, but only Exa effectively sought feedback on their product usage. Exa sent a short email from a product team member, offering an incentive for a \"one-liner\" response after actual usage, rather than relying on automated sequences or sales pitches. This approach led to detailed product feedback and specific, helpful replies, which the author contrasts with the other vendors' ineffective or absent outreach."
+  },
+  "https://www.saastr.com/i-graded-500-apps-id-buy-just-43-outright/": {
+    "created_at": "2026-12-18T16:38:52.472497+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr's AI VP of Revenue, 10K, evaluated 500 B2B applications and stated it would purchase only 43 of them outright on a universal basis. The reviews and buying recommendations vary depending on company size—categorized as startups, scaleups, and enterprises—with only nine products making the buy list for all three tiers."
   },
   "https://www.saastr.com/i-was-wrong-about-marketing-roi-heres-what-100000000-in-sponsorships-taught-me/": {
     "created_at": "2026-08-04T13:05:11.516765+00:00",

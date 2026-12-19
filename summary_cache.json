@@ -119,6 +119,12 @@
     "prompt_version": 1,
     "summary": "The source text is too thin to summarize meaningfully."
   },
+  "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": {
+    "created_at": "2026-12-19T15:43:43.377299+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The source text discusses a monthly roundup of AI and large language model developments, including recent open-weight architecture releases, trends in hybrid attention, pre-training dynamics, and open-weight model efficiency. It also covers performance metrics for specific models like Kimi K3.1 Pro and DeepSeek V4.1 Flash, alongside personal reflections on single-tasking and reading habits."
+  },
   "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": {
     "created_at": "2026-11-15T17:36:32.138910+00:00",
     "model": "gemini-2.5-flash",
@@ -244,6 +250,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The source text is too thin to summarize meaningfully."
+  },
+  "https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
+    "created_at": "2026-12-19T15:43:30.373577+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Anthropic Co-Founder and Responsible Scaling Officer Sam McCandlish posted an update expanding on the company's safeguards regarding AI research. This update follows the organization's ongoing efforts throughout the year to control knowledge at the frontier of artificial intelligence."
   },
   "https://www.interconnects.ai/p/artificial-analysis-v5-and-the-benchmarkers": {
     "created_at": "2026-10-28T17:02:31.851156+00:00",
@@ -2260,6 +2272,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The Silicon Valley Bank (SVB) brand will be retired starting in early October, with its services transitioning under First Citizens' new brand names, marking the end of a 43-year-old institution crucial to the startup economy. SVB failed in March 2023 due to mismanagement, including issues with interest rate risk and concentrated deposits, and its acquirer, First Citizens, is still paying the FDIC for the deal and facing a trademark lawsuit."
+  },
+  "https://www.saastr.com/google-clouds-cro-on-running-a-16000-person-sales-org-with-flat-headcount-for-3-years-quarterly-planning-pass-fail-technical-training-and-reps-who-must-use-what-they-sell/": {
+    "created_at": "2026-12-19T15:43:56.148158+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Google Cloud President and CRO Matt Renner discussed how his 16,000-person go-to-market organization has maintained a flat headcount for three years while growing the business. Key changes include shifting to quarterly planning, requiring all sales representatives to use the products they sell and undergo mandatory technical training, and utilizing AI to remove back-office work so reps can spend more time facing customers."
   },
   "https://www.saastr.com/half-your-crm-is-wrong-ai-prospecting-in-a-world-of-49-exec-turnover/": {
     "created_at": "2026-10-25T14:54:50.722623+00:00",

@@ -3203,6 +3203,12 @@
     "prompt_version": 1,
     "summary": "The author's company migrated from Marketo after their agent encountered severe API limitations, repeatedly stalling and recommending alternatives. This decision, driven by the agent's functional assessment rather than a human procurement process, highlights a shift where API quality becomes a primary churn factor. Vendors face a new challenge as agents, without loyalty or political reasons, surface product failures and suggest replacements."
   },
+  "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/": {
+    "created_at": "2026-12-20T15:58:38.265613+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "An organization reduced its usage of a purchased AI vendor agent to 10% after its own in-house agent gradually took over the workflows. The vendor failed to notice the usage drop over six months and instead asked the customer to purchase more."
+  },
   "https://www.saastr.com/your-top-job-for-2027-hire-1-2-execs-who-can-take-the-load-not-just-do-the-work/": {
     "created_at": "2026-10-25T14:54:30.743260+00:00",
     "model": "gemini-2.5-flash",

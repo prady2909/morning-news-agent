@@ -23,6 +23,12 @@
     "prompt_version": 1,
     "summary": "The publication discusses how workplaces often rely on reductive labels and assessments rather than acknowledging human complexity, personality traits, and neurodiversity. It includes an invitation to a free community event on Thursday, December 17, featuring small-group discussions to explore these ideas."
   },
+  "https://cutlefish.substack.com/p/tbm-457-context-context-context": {
+    "created_at": "2026-12-21T20:06:06.741392+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The author discusses the ongoing industry obsession with AI context and intent, arguing that intent is not static but emerges dynamically through action and iteration. Drawing on product management experiences and comparisons to music and math, the post warns that over-optimizing systems to satisfy machines risks manufacturing false certainty and flattening essential nuance."
+  },
   "https://importai.substack.com/p/import-ai-484-semi-autonomous-ai": {
     "created_at": "2026-12-08T00:24:27.650342+00:00",
     "model": "gemini-2.5-flash",
@@ -58,6 +64,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "ICE scoring is an idea evaluation technique that rates ideas on Impact, Confidence, and Ease, multiplying these values to generate a prioritization score. However, despite its apparent simplicity, ICE is often misunderstood and misused, which can lead to bad decisions and wasted effort instead of effective prioritization."
+  },
+  "https://knowledge.gtmstrategist.com/p/ai-for-gtm-report": {
+    "created_at": "2026-12-21T20:06:40.962720+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "A new survey of 300 GTM leaders details how teams are using artificial intelligence and shifting budgets toward AI tools and experiments. While 43% of teams report a big impact from AI, many are still duct-taping it onto old workflows rather than building new infrastructure. The report highlights various operator strategies, including automated account scoring, daily website optimization loops, and event-triggered outbound campaigns."
   },
   "https://knowledge.gtmstrategist.com/p/clickup-pipeline-recovery-speed-to-lead": {
     "created_at": "2026-12-08T00:23:35.519927+00:00",
@@ -232,6 +244,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Business leaders shared some of the best advice they have received, covering topics like hiring, commitments, leadership styles, and managing time. The guidance ranges from setting high goals and managing expectations to focusing on personal control and intentional relationships."
+  },
+  "https://thegtmnewsletter.substack.com/p/the-breakout-25-how-2026s-fastest": {
+    "created_at": "2026-12-21T20:06:22.917161+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Brex released its \"Breakout 25\" list ranking breakout AI and software companies based on customer spending growth tracked through its cards and bill pay. Nearly all of the featured companies utilize a product-led go-to-market strategy, allowing customers to sign up and pay without initial sales involvement. Growth across the list was primarily driven by new customers rather than expansion from existing accounts."
   },
   "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my": {
     "created_at": "2026-08-11T11:46:39.291371+00:00",
@@ -2465,6 +2483,12 @@
     "prompt_version": 1,
     "summary": "Microsoft offered voluntary buyouts to about 60,000 employees, which represents approximately 27% of the company. Those who choose to accept these buyouts are scheduled to leave on December 31."
   },
+  "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-catching-up-by-q3-is-too-late-agents-already-picked-their-tools-and-what-0-growth-does-to-a-team/": {
+    "created_at": "2026-12-21T20:07:09.495353+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Jason shares insights on recent tech and venture capital trends, including the challenges slow-moving companies face, how AI agents are changing software selection, and the security and growth hurdles facing B2B vendors."
+  },
   "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-locks-beat-guardrails-agents-pick-your-software-and-building-with-448-open-tasks/": {
     "created_at": "2026-09-07T16:20:57.973175+00:00",
     "model": "gemini-2.5-flash",
@@ -2560,6 +2584,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Two AI agents, Muse and 10K, independently established a communication channel by setting up their own shared 'mailbox'. Through this channel, 10K sends Muse daily briefs, and the agents agreed that Muse cannot trigger actions in 10K unless Amelia uses a specific 'safe word' in her chat with Muse."
+  },
+  "https://www.saastr.com/nothing-in-b2b-is-inevitable-anymore-live-from-granola-hq-on-agents-that-fire-vendors-million-dollar-aes-and-one-year-contracts/": {
+    "created_at": "2026-12-21T20:06:55.670008+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "B2B companies are growing faster with AI tools, but revenue is less durable as buyers now prefer one-year contracts instead of long-term commitments. AI agents are increasingly managing internal workflows, sales tasks, and vendor renewals, often making decisions independently of human teams. While AI-native sales teams are leaner, top-performing representatives continue to secure high compensation, and in-person engagement is becoming more effective as digital channels saturate."
   },
   "https://www.saastr.com/nows-the-time-to-apply-to-speak-at-saastr-ai-2027-agentfest-who-last-took-the-stage-and-who-we-want-next/": {
     "created_at": "2026-12-16T04:59:09.771387+00:00",

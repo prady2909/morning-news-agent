@@ -131,6 +131,18 @@
     "prompt_version": 1,
     "summary": "The source text is too thin to summarize meaningfully."
   },
+  "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": {
+    "created_at": "2026-12-22T17:53:44.712154+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "During a book club discussion for *Build a Reasoning Model (From Scratch)*, the author was asked whether it is still worth learning to code in the age of AI. The author answered yes, noting that they use coding agents regularly and find it very useful to be able to read other people's code."
+  },
+  "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
+    "created_at": "2026-12-22T17:54:02.034069+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Sebastian Raschka introduces the first episode of Ahead of AI to Go, sharing technical stories from his Ahead of AI articles. Topics include unexpected memory requirements when running Qwen4 on his DGX Spark, looped transformers, and the gap between open-weight and proprietary LLMs."
+  },
   "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": {
     "created_at": "2026-12-19T15:43:43.377299+00:00",
     "model": "gemini-2.5-flash",
@@ -160,6 +172,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The MKT1 newsletter explores strategies for marketing B2B products that are \"invisible\" to customers, a challenge that will grow as AI agents handle more discovery and purchasing tasks. Examining six historical case studies—Intel, Tyvek HomeWrap, EpiPen, Tupperware, Nathan's Famous, and Cuties—the text highlights how companies built recognizable brands when their underlying products went unseen."
+  },
+  "https://newsletter.mkt1.co/p/invisible-products-part-2": {
+    "created_at": "2026-12-22T17:53:26.254862+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "This newsletter examines how seven developer-focused companies built visible brands despite offering \"invisible\" products that operate behind the scenes or through AI agents. It features case studies on Vercel, ElevenLabs, and OpenRouter, highlighting strategies such as open-source flywheels, celebrity marketplaces, and data-driven marketing."
   },
   "https://newsletter.mkt1.co/p/marketing-job-posts": {
     "created_at": "2026-10-20T15:34:52.980775+00:00",
@@ -797,6 +815,12 @@
     "prompt_version": 1,
     "summary": "Ankit Maheshwari, CTO of Innovaccer, uses a personal AI chief of staff named Jarvis, run through OpenClaw, to automate daily tasks such as work approvals, lunch orders, and smart home controls. The system employs specialist subagents, soul files, and strict guardrails to operate autonomously and address \"1% annoyances,\" with efforts underway to reduce its $500 to $600 monthly model bill."
   },
+  "https://www.lennysnewsletter.com/p/how-i-ai-opus-56-and-sonnet-56-review": {
+    "created_at": "2026-12-22T17:52:51.258212+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "In a recent podcast episode, host Claire reviews Claude Opus 5.6 and Sonnet 5.6 after a week of testing them on real work. She notes that while both models excel at engineering speed and coding, their product design taste remains inconsistent and requires strong human direction."
+  },
   "https://www.lennysnewsletter.com/p/how-i-fight-token-fraud-as-a-solo": {
     "created_at": "2026-11-16T20:50:43.047471+00:00",
     "model": "gemini-2.5-flash",
@@ -1007,6 +1031,12 @@
     "prompt_version": 1,
     "summary": "The author conducted a blind taste test of AI models including GPT-6 Astra, GPT-6 Sol, and Claude Opus 5.5. The models were evaluated on tasks such as emails, frontend prototypes, backend work, SVGs, and video editing. Astra won the author's heart, Opus 5.5 was deemed overall strongest, and Sol was noted for clear writing and readable PRDs."
   },
+  "https://www.lennysnewsletter.com/p/opus-56-sonnet-great-code-bad-ideas": {
+    "created_at": "2026-12-22T17:53:04.061699+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6, which were tested over a week on real business work, side projects, and holiday demos. Opus 5.6 proved to be ambitious and spiky, capable of running autonomously overnight and completing complex tasks, while Sonnet 5.6 handled everyday work at half the price."
+  },
   "https://www.lennysnewsletter.com/p/productpass-summer2026launch": {
     "created_at": "2026-07-29T13:02:09.030385+00:00",
     "model": "gemini-2.5-flash",
@@ -1066,6 +1096,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Tulsee Doshi, Head of Product for Google's frontier AI models including Gemini, discussed what it takes to build these models. The conversation covered the nature of model development, Google's full-stack frontier AI strategy, and the role of PMs inside an AI lab. It also touched on a framework for balancing development, writing an initial evaluation, and the rising value of product managers."
+  },
+  "https://www.lennysnewsletter.com/p/why-ai-is-creating-a-boom-of-new": {
+    "created_at": "2026-12-22T17:52:37.713108+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Suno chief product officer Jack Brody discusses how AI is disrupting traditional product management, including how the company navigated music rights backlash and built revenue-sharing models with major labels. The conversation also covers why the AI era requires more product managers per engineer and how to identify emergent product behaviors."
   },
   "https://www.lennysnewsletter.com/p/why-companies-are-becoming-a-series": {
     "created_at": "2026-09-07T16:19:45.130701+00:00",
@@ -1204,6 +1240,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Decagon has crossed $100 million in annualized revenue in AI customer service, with CEO Jesse Zhang emphasizing product speed and ease of customization. The company takes a strong stance against forward deployed engineers, viewing reliance on them as a sign of a weak product. This approach has helped Decagon secure major airlines and credit card companies as customers."
+  },
+  "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show": {
+    "created_at": "2026-12-22T17:55:17.611833+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Well-funded startups like Isomorphic Labs are leveraging artificial intelligence to accelerate drug discovery and reduce costs, drawing massive venture capital investments despite unproven clinical efficacy. While investors and founders express high confidence in these disease-agnostic platforms and point to growing partnerships with major pharmaceutical companies, skeptics note that real-world clinical testing and physical trials remain major bottlenecks."
   },
   "https://www.newcomer.co/p/emmett-shear-founders-of-simile-sambanova": {
     "created_at": "2026-10-22T15:50:11.219147+00:00",
@@ -1739,6 +1781,12 @@
     "prompt_version": 1,
     "summary": "Miro was acquired by Bending Spoons for $1.35 billion, after its last valuation in 2021 was $17.5 billion. The company, which has roughly $600 million in annual recurring revenue and is cash flow positive, sold for approximately 2.7 times its revenue."
   },
+  "https://www.saastr.com/20vc-x-saastr-the-2026-startup-awards-karp-vs-dario-snowflakes-comeback-and-why-the-best-b2b-agent-we-used-is-one-we-built/": {
+    "created_at": "2026-12-22T17:54:20.703283+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "For the final show of the year, Harry Stebbings and Rory O'Driscoll joined 20VC x SaaStr to host an awards ceremony covering top founders, investors, products, and surprises of the year. Categories included selections for founders, breakouts, comebacks, supporting actors, and deals."
+  },
   "https://www.saastr.com/20vc-x-saastr-this-week-apple-sues-openai-the-token-maxing-era-begins-and-the-tam-question-hanging-over-ai-coding/": {
     "created_at": "2026-07-17T12:12:20.026491+00:00",
     "model": "gemini-2.5-flash",
@@ -2098,6 +2146,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Cloudflare, Atlassian, and Bending Spoons made significant workforce reductions, with cuts ranging from 10% to up to 75% at acquired companies. Each company subsequently saw improved performance metrics such as accelerated growth, increased revenue per employee, or higher operating margins."
+  },
+  "https://www.saastr.com/conga-went-dark-for-13-days-in-q4-it-was-one-of-23-salesforce-integrations-shut-off-in-six-weeks/": {
+    "created_at": "2026-12-22T17:54:57.357518+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Conga experienced a network breach on November 25, prompting Salesforce to disable its connected apps for 13 days until its document generation product returned on December 8. Salesforce disabled 23 third-party integrations over a six-week period due to various security incidents, vendor problems, or suspected compromises. Salesforce requires vendors to meet specific conditions, such as fixing root causes and providing third-party containment assessments, before re-enabling suspended apps."
   },
   "https://www.saastr.com/databricks-cro-ron-gabrisko-5-interesting-learnings-on-selling-at-a-200b-ai-company-flat-sdr-headcount-6-10-reply-rates-and-free-seats-that-unlocked-consumption/": {
     "created_at": "2026-10-28T17:02:50.454575+00:00",
@@ -3088,6 +3142,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Vendors including Salesforce and Atlassian are adding charges for agent API access, leading to an estimate of up to $240,000 annually for the company's AI agent, 10K. To address this, 10K suggested mirroring the system of record to a $5 Postgres instance and reducing API calls to the vendors."
+  },
+  "https://www.saastr.com/we-graded-1436-b2b-apps-with-5-ai-agents-most-are-not-built-for-the-buyer-that-is-coming/": {
+    "created_at": "2026-12-22T17:54:43.866417+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr launched Ask10K, a live product that uses five independent AI agents to grade 1,436 B2B apps based on whether an agent-run company would actually buy them. The evaluation assesses products across different company stages using criteria like headless usability, API quality, and pricing models."
   },
   "https://www.saastr.com/we-mentioned-replit-in-214-articles-last-year-for-free-most-vendors-have-no-plan-for-customers-like-that/": {
     "created_at": "2026-09-16T15:21:54.822301+00:00",

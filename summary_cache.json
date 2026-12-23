@@ -83,6 +83,12 @@
     "prompt_version": 1,
     "summary": "Businesses are facing a challenge with product differentiation due to the widespread availability of AI, which has made code and generic messaging easier to copy. To stand out, companies are advised to evaluate their hard-to-copy moats, develop strategic narratives using customer insights, and test messaging with both synthetic personas and real humans."
   },
+  "https://knowledge.gtmstrategist.com/p/top-5-gtm-lessons-2026": {
+    "created_at": "2026-12-23T17:46:43.860174+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "An annual review of go-to-market strategies highlights five key lessons for 2026, emphasizing context-driven AI builds in Claude Code over fragmented tool stacks. The insights stress that while AI handles drafting and operational tasks, genuine human connections, strategic positioning, and structured content engines remain vital."
+  },
   "https://lg.substack.com/p/agency-in-the-age-of-agents": {
     "created_at": "2026-12-17T17:07:36.793025+00:00",
     "model": "gemini-2.5-flash",
@@ -250,6 +256,18 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Nico Druelle, founder of the GTM engineering agency The Revenue Architects, discusses building custom sales operating systems, leveraging code and agents for client work, and driving internal tool adoption. The episode also covers strategies for running competitor campaigns, curating intent signals, and details sponsor Sumble's graph-based GTM data platform."
+  },
+  "https://thegtmengineer.substack.com/p/gtme-round-up-75-lessons-from-the": {
+    "created_at": "2026-12-23T17:47:09.319003+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "At a recent GTM Engineering Gala, four finalists competed for the \"Rookie of the Year\" award, which was won by Chris Prinz for his work at Modal. The finalists shared advice with the community regarding how to enter the field, handle unexpected aspects of the role, and identify useful projects to build."
+  },
+  "https://thegtmnewsletter.substack.com/p/ai-models-for-sales-anshul-gupta-actively": {
+    "created_at": "2026-12-23T17:46:56.649561+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Anshul Gupta, co-founder of Actively AI, discusses why AI models are not reliably improving at sales despite advancing in other fields like coding and law. The discussion covers why sales is uniquely difficult for AI due to private data and a lack of clear right answers, why chat and copilots are the wrong form factor, and how proactive digital workers can impact go-to-market teams."
   },
   "https://thegtmnewsletter.substack.com/p/open-model-adoption-jeffrey-morgan-ollama": {
     "created_at": "2026-12-08T00:24:01.534898+00:00",
@@ -845,6 +863,12 @@
     "prompt_version": 1,
     "summary": "In this podcast episode, Metaview CTO Nick Mayhew discusses how the company transitioned its internal tracking from a master spreadsheet to an analytics database using Claude Code, allowing employees to query live company data in plain English. He also demonstrates Metaview's internal Slack coding agent, Rook, which has achieved over 3,500 sessions and 1,600 merged PRs."
   },
+  "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why": {
+    "created_at": "2026-12-23T17:46:25.980625+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Microsoft Copilot executive vice president Jacob Andreou discusses how his team improved the AI assistant. Topics include why work context matters more than raw model intelligence, why Microsoft integrated Office inside Copilot, and how Copilot Code enables non-developers to code."
+  },
   "https://www.lennysnewsletter.com/p/how-openai-uses-chatgpt-sites-live": {
     "created_at": "2026-10-05T19:32:51.626345+00:00",
     "model": "gemini-2.5-flash",
@@ -1127,6 +1151,12 @@
     "prompt_version": 1,
     "summary": "Last week, top founders and investors gathered for the Cerebral Valley AI Summit amidst industry turbulence. Leaders from various companies shared their thoughts about the future of AI. All 13 onstage conversations from the summit are being published."
   },
+  "https://www.newcomer.co/p/2026-year-in-review-top-ten-things": {
+    "created_at": "2026-12-23T17:47:35.864886+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "European tech experienced a boom year with investment rising 62%, featuring the rise of global category leaders rooted in local hubs and significant venture capital activity centered around London and DeepMind alumni. At the same time, some U.S. firms like Sequoia Capital closed their London offices to cover Europe from the States, while growth capital arrived from public entities and corporate investors such as Nvidia. Additionally, Milanese software roll-up Bending Spoons went public in July and acquired several companies."
+  },
   "https://www.newcomer.co/p/9-videos-from-machine-earning-towns": {
     "created_at": "2026-10-06T17:04:33.278832+00:00",
     "model": "gemini-2.5-flash",
@@ -1306,6 +1336,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Indian founders are increasingly moving to the US for AI opportunities and to learn about the US market. Following this trend, Indian VC firms are also expanding their presence in the Bay Area, opening offices and hiring executives. This comes after Indian VCs made over a hundred investments in US-based companies over the past two years."
+  },
+  "https://www.newcomer.co/p/indias-startup-ecosystem-faces-a": {
+    "created_at": "2026-12-23T17:48:02.861292+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "India's tech ecosystem is facing a crisis of confidence as founders and venture capitalists question the local market amidst the U.S. AI boom, a lack of deep tech startups, and domestic job challenges. Many founders and VCs visiting the Bay Area are alarmed by a widening innovation and financial gap, leading some to struggle with talent retention and consider relocating. While India has a number of billion-dollar startups, their figures and consumer market sizes are small compared to the U.S., causing some Indian funds to diversify and deepen their presence in America."
   },
   "https://www.newcomer.co/p/industry-turmoil-dents-vc-confidence": {
     "created_at": "2026-12-16T04:58:41.163985+00:00",
@@ -3178,6 +3214,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "A company built its own scheduling tool, suggested by their AI agent 10K, who built it on Replit in about 20 minutes. This custom booker integrates with internal data, allowing for the real-time creation of personalized prospectuses and intelligent routing of prospects to the correct team member. The existing scheduling tool, Calendly, could not provide these deep data integrations or dynamic routing capabilities."
+  },
+  "https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/": {
+    "created_at": "2026-12-23T17:47:22.273282+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Over the course of a year, SaaStr reduced its usage of AI agents from 30 to 21, with six agents ultimately handling the majority of the day-to-day work. Their primary agent, 10K, successfully manages revenue operations, quote-to-cash workflows, and vendor evaluations, which helped reduce late invoices from 56% to 8%."
   },
   "https://www.saastr.com/weve-been-running-salesforce-headless-and-our-own-claudeforce-for-6-months-were-never-going-back/": {
     "created_at": "2026-08-31T17:57:03.861240+00:00",

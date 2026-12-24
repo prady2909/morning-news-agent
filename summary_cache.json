@@ -1151,6 +1151,12 @@
     "prompt_version": 1,
     "summary": "Last week, top founders and investors gathered for the Cerebral Valley AI Summit amidst industry turbulence. Leaders from various companies shared their thoughts about the future of AI. All 13 onstage conversations from the summit are being published."
   },
+  "https://www.newcomer.co/p/2026-year-in-review-must-see-vc-twitter": {
+    "created_at": "2026-12-24T17:35:34.755292+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "A year-in-review highlights notable tech and venture capital disputes on X, including conflicts involving General Catalyst's marketing content, a term sheet disagreement between Vinod Khosla and Matthew Prince, and debates involving Brendan Foody and Sequoia. These online interactions demonstrate why the platform remains an essential discussion space for the industry."
+  },
   "https://www.newcomer.co/p/2026-year-in-review-top-ten-things": {
     "created_at": "2026-12-23T17:47:35.864886+00:00",
     "model": "gemini-2.5-flash",
@@ -1900,6 +1906,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "HubSpot's co-founder, Brian Halligan, has returned as President and CEO, replacing Yamini Rangan who stepped down. Halligan calls this a \"re-founding\" to reaccelerate growth and pivot the company towards being a \"Customer Harness Company.\" The board made the change because they concluded the previous success metrics no longer predict the future."
+  },
+  "https://www.saastr.com/5-interesting-learnings-from-okta-at-3-3-billion-in-revenue-stock-up-147-109-nrr-and-ai-is-driving-upgrades-before-it-drives-ai-revenue/": {
+    "created_at": "2026-12-24T17:35:08.129500+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Okta reported strong financial results for its latest quarter, including $834 million in revenue, a 109% Net Retention Rate, and cRPO growth rising to 15%. Driven by existing customers buying more and rising demand fueled by AI-powered attacks, Okta's stock has risen 167% this year."
   },
   "https://www.saastr.com/5-interesting-learnings-from-palantir-at-7-7-billion-arr-93-growth-157-nrr-and-a-rule-of-40-score-of-155/": {
     "created_at": "2026-08-05T12:55:22.780714+00:00",
@@ -3214,6 +3226,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "A company built its own scheduling tool, suggested by their AI agent 10K, who built it on Replit in about 20 minutes. This custom booker integrates with internal data, allowing for the real-time creation of personalized prospectuses and intelligent routing of prospects to the correct team member. The existing scheduling tool, Calendly, could not provide these deep data integrations or dynamic routing capabilities."
+  },
+  "https://www.saastr.com/we-vibe-coded-our-own-crm-v1-took-a-day-making-it-great-took-a-year-and-500-to-1000-hours/": {
+    "created_at": "2026-12-24T17:35:20.783042+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The source text is too thin to summarize meaningfully."
   },
   "https://www.saastr.com/we-went-from-30-ai-agents-to-21-and-6-do-most-of-the-work-our-top-10-learnings-from-a-full-year-the-agents-021/": {
     "created_at": "2026-12-23T17:47:22.273282+00:00",

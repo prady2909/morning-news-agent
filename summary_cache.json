@@ -1739,6 +1739,12 @@
     "prompt_version": 1,
     "summary": "The text is too long and covers too many varied substories to summarize meaningfully in a few sentences."
   },
+  "https://www.notboring.co/p/weekly-dose-of-optimism-225": {
+    "created_at": "2026-12-25T17:31:02.850753+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SpaceX successfully completed the first-ever full recovery of both stages of an orbital rocket during Starship Flight 16 in Texas. Both the Version 3 Super Heavy booster and the Ship 43 upper stage were caught by the launch tower and are reported to be in good shape for future reflights."
+  },
   "https://www.saastr.com/2026-is-the-biggest-ipo-year-in-history-but-take-out-one-company-and-its-one-of-the-worst/": {
     "created_at": "2026-08-03T13:43:45.186286+00:00",
     "model": "gemini-2.5-flash",
@@ -3263,6 +3269,12 @@
     "prompt_version": 1,
     "summary": "A key sign B2B marketing programs may not scale well is spending too much in the aggregate. Although organic leads can initially make marketing appear more cost-effective, the real measure is if total marketing spend divided by total new customer revenue—from both paid and free sources—makes sense. If this blended cost doesn't make sense, it indicates an underlying problem with the program's scalability."
   },
+  "https://www.saastr.com/what-do-the-fastest-growing-b2b-companies-spend-on-sales-marketing-today-17-23-of-revenue-at-the-top-25-40-for-everyone-else/": {
+    "created_at": "2026-12-25T17:30:48.245906+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "An analysis of recent public B2B company filings shows that the fastest-growing companies spend the least on sales and marketing as a share of revenue, while slower-growing companies spend the most. Hypergrowth companies with over 90% growth spend 17% to 23% of revenue in this area, whereas companies growing under 25% spend between 31% and 42%."
+  },
   "https://www.saastr.com/what-is-a-good-demo-conversion-rate-for-saas-startup/": {
     "created_at": "2026-08-10T11:49:27.315247+00:00",
     "model": "gemini-2.5-flash",
@@ -3310,6 +3322,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "When companies experience slow growth, they often turn to tactics such as raising prices, eliminating low-end offerings, or forcing annual contracts on existing customers. While these strategies may temporarily improve short-term metrics, they erode long-term trust and risk losing customers to alternatives, especially as switching costs in the market decrease."
+  },
+  "https://www.saastr.com/when-the-2-loses-badly-commerce-com-formerly-bigcommerce-sells-for-380m-shopify-ends-the-year-at-220b/": {
+    "created_at": "2026-12-25T17:31:17.615588+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Commerce.com, formerly known as BigCommerce, has agreed to go private as Haveli Investments acquires the company for an enterprise value of approximately $380 million in cash. The sale follows years of slowing growth and strategic missteps, contrasting sharply with competitor Shopify's continued market expansion and high free cash flow."
   },
   "https://www.saastr.com/why-you-dont-want-humans-doing-outbound-anymore/": {
     "created_at": "2026-11-02T20:40:16.862535+00:00",

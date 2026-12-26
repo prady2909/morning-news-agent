@@ -1853,6 +1853,12 @@
     "prompt_version": 1,
     "summary": "Even with a significant number of AI agents in operation, B2B software like CRM remains necessary because humans need structured interfaces for their work. AI agents also require a shared system of record to maintain consistent logic and prevent data inconsistencies. Additionally, enterprise software provides essential safety nets, compliance features, and a central source of truth for integration with other business systems."
   },
+  "https://www.saastr.com/37-b2b-apps-rank-top-3-in-chatgpt-or-claude-our-ai-agent-wouldnt-shortlist-any-of-them/": {
+    "created_at": "2026-12-26T16:47:22.937922+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Out of 812 B2B apps compared, 37 that rank in the Top 3 on ChatGPT or Claude received scores below 70 from an AI agent named 10K, failing to make its shortlist. The evaluation is based on how well an agent can evaluate, buy, and operate the app, looking at factors like APIs, MCP servers, public pricing, and headless running."
+  },
   "https://www.saastr.com/5-4m-impressions-driving-11749-to-their-signup-form-what-advertising-on-saastr-ai-media-actually-delivers/": {
     "created_at": "2026-07-21T12:25:31.318087+00:00",
     "model": "gemini-2.5-flash",
@@ -2854,6 +2860,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Chargebee, a billing system for over 6,500 businesses, has implemented new features to support AI companies that frequently change their pricing models from seats to credits, actions, or outcomes. Its 2026 updates include a single catalog for credit, action, and outcome pricing, as well as an MCP server for AI tools to read and act on live account data. The system also offers CPQ (Configure, Price, Quote) built on the billing engine, and is utilized by companies such as Gorgias, CodeRabbit, and Zapier."
+  },
+  "https://www.saastr.com/saastr-ai-app-of-the-week-clarify-the-ai-crm-with-unlimited-seats-that-took-one-sales-team-from-10-hours-of-data-entry-a-week-to-5-minutes/": {
+    "created_at": "2026-12-26T16:47:35.920709+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Clarify is an AI-native CRM that builds itself using data from inboxes, calendars, and calls, while charging based on AI work rather than per-user seats. Companies like Defensive Networks and Tesorio have adopted the platform to reduce manual data entry, lower software costs, and migrate legacy systems."
   },
   "https://www.saastr.com/saastr-ai-app-of-the-week-larridin-the-median-engineer-now-bills-213-a-week-in-ai-coding-tokens-larridin-tells-you-what-it-bought/": {
     "created_at": "2026-09-27T15:33:24.589593+00:00",

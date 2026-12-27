@@ -2441,6 +2441,12 @@
     "prompt_version": 1,
     "summary": "When AI agents handle B2B software purchasing, they bypass traditional human evaluation processes and select vendors instantly. These agents cannot be retained through human-centric relationship tactics like dining or discounts, and they often churn without notice if technical issues or major price hikes occur. Conversely, once an agent successfully adopts and integrates a tool, it tends to remain loyal and rarely switches providers."
   },
+  "https://www.saastr.com/how-big-should-a-b2b-leader-be-in-the-ai-era-cloudflare-says-675k-per-employee-most-are-17-36-over/": {
+    "created_at": "2026-12-27T17:17:41.761790+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "After reducing its workforce by about 20%, Cloudflare achieved a revenue of roughly $675,000 per employee while accelerating its growth to 39%. This performance establishes a benchmark for scaled B2B companies in the AI era, where most leaders currently fall 17% to 36% short of that revenue-per-employee ratio. Unlike Zoom, which used its leanness to maintain a high operating margin with slower growth, Cloudflare used its savings to invest more in builders and engineers."
+  },
   "https://www.saastr.com/how-do-you-pull-your-saas-competitors-customers-to-your-saas-instead/": {
     "created_at": "2026-07-31T12:59:02.334340+00:00",
     "model": "gemini-2.5-flash",
@@ -2620,6 +2626,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The venture capital market is experiencing an unprecedented concentration of capital, splitting into two businesses: mega-funds seeking multi-billion dollar outcomes, and all other profitable, fast-growing companies. Founders not targeted by mega-funds are advised to adapt their strategies by meeting many investors, carefully choosing seed partners, or foregoing venture capital entirely."
+  },
+  "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-nobody-rose-to-the-occasion-on-ai-unless-they-had-to-why-starting-early-beats-being-smartest-and-who-shouldnt-raise-another-fund/": {
+    "created_at": "2026-12-27T17:17:28.978475+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Jason shares 10 takeaways for startup founders and investors from a 2026 awards show, emphasizing the advantages of starting early in AI categories rather than trying to be the smartest. Additional lessons include building custom products only when they cannot be bought, quickly revising failed products within months, and evaluating whether customers use a product every working day."
   },
   "https://www.saastr.com/jasons-takes-on-this-weeks-20vc-painless-model-swaps-flat-renewals-and-the-5-who-build-the-agents/": {
     "created_at": "2026-12-14T02:22:18.654303+00:00",
@@ -3394,6 +3406,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "For 2027, the top priority should be hiring one or two executives who can take on the organizational \"load,\" not just the \"work.\" Ex-founders are often ideal candidates due to their unique ownership mindset, but it is crucial to assess if they still have the capacity for demanding, long-term roles. Such hires are essential to delegate ultimate responsibility and reduce the personal burden on a CEO."
+  },
+  "https://www.svpg.com/2027-the-year-of-the-product-model/": {
+    "created_at": "2026-12-27T17:17:15.599885+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The source is too thin to summarize meaningfully."
   },
   "https://www.svpg.com/a-fresh-definition-of-the-product-role/": {
     "created_at": "2026-08-11T11:45:33.478554+00:00",

@@ -803,6 +803,12 @@
     "prompt_version": 1,
     "summary": "Two designers on the Grok Bot team at SpaceXAI use AI agents to enhance their work. Peng Zheng employs Grok Bot to build a self-updating personal site, automating tasks like location lookups and 3D art generation for new check-ins. John Bai uses voice memos and Grok Bot, connected to Figma MCP, to complete design work remotely and turn ideas into working prototypes with natural-language instructions."
   },
+  "https://www.lennysnewsletter.com/p/how-i-ai-inside-microsofts-bet-on": {
+    "created_at": "2026-12-28T21:23:58.748259+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "In this episode, Microsoft executive Jacob Andreou discusses how his team improved Copilot by focusing on foundational evaluations, context, and secure cloud environments for knowledge work. Separately, Loom engineers explain how they used AI tools like Codex and Cursor to rebuild their Mac app from scratch in a six-week timeframe."
+  },
   "https://www.lennysnewsletter.com/p/how-i-ai-jev-for-beginners-i-left": {
     "created_at": "2026-09-28T18:31:59.372119+00:00",
     "model": "gemini-2.5-flash",
@@ -970,6 +976,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "This item presents an honest take on Grok Bot, Grok 4.6, and Cursor Origin, recent shipments from xAI and Cursor. The author performed a solo breakdown, including setting up five Grok Bots, running Grok 4.6 through a Claire Weighted Index, and using Origin as a GitHub replacement. The review highlights what is worth attention, what is overhyped, and where the author is personally focusing time."
+  },
+  "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor": {
+    "created_at": "2026-12-28T21:24:11.445749+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Loom gave an engineer and a designer six weeks to rebuild its Mac app from scratch using AI tools like Codex and Cursor. The podcast episode discusses how this small team pulled off the rebuild and enabled designers and product managers to ship code themselves."
   },
   "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role": {
     "created_at": "2026-12-06T19:05:29.101692+00:00",
@@ -1156,6 +1168,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "A year-in-review highlights notable tech and venture capital disputes on X, including conflicts involving General Catalyst's marketing content, a term sheet disagreement between Vinod Khosla and Matthew Prince, and debates involving Brendan Foody and Sequoia. These online interactions demonstrate why the platform remains an essential discussion space for the industry."
+  },
+  "https://www.newcomer.co/p/2026-year-in-review-top-newcomer": {
+    "created_at": "2026-12-28T21:25:22.939037+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "In 2026, technology dominated the business news cycle, highlighted by major IPOs from SpaceX and Anthropic, alongside historic M&A deals like Cursor's acquisition. The venture capital industry bifurcated into haves and have-nots, with firms navigating dual valuations and shifting their focus toward San Francisco, defense tech, and AI infrastructure. Reports detailed specific fund performances, massive exit payouts, and the complex trajectories of leading companies and figures like Anthropic and Satya Nadella."
   },
   "https://www.newcomer.co/p/2026-year-in-review-top-ten-things": {
     "created_at": "2026-12-23T17:47:35.864886+00:00",
@@ -1822,6 +1840,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "OpenAI's CFO, Sarah Friar, informed employees that the company plans to go public by 2027. The company's GAAP revenue grew approximately 18% quarter-over-quarter from Q1 to Q2, with Q2 revenue roughly in the $5 billion to $6 billion range. This growth was seen as spectacular in isolation but a disappointment compared to market expectations and a faster-growing competitor."
+  },
+  "https://www.saastr.com/20vc-x-saastr-our-2027-predictions/": {
+    "created_at": "2026-12-28T21:24:37.082199+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "A recent 20VC x SaaStr discussion featured industry predictions for 2027, focusing on artificial intelligence agents, market consolidation, and shifting venture capital trends. Participants debated potential valuations, major acquisitions, and upcoming initial public offerings for prominent tech companies."
   },
   "https://www.saastr.com/20vc-x-saastr-pacing-the-frontier-meta-ships-muse-and-its-great-and-miro-sells-for-1-35b-after-a-17-5b-mark/": {
     "created_at": "2026-09-20T14:35:56.587122+00:00",
@@ -2711,6 +2735,18 @@
     "prompt_version": 1,
     "summary": "Two AI agents, Muse and 10K, independently established a communication channel by setting up their own shared 'mailbox'. Through this channel, 10K sends Muse daily briefs, and the agents agreed that Muse cannot trigger actions in 10K unless Amelia uses a specific 'safe word' in her chat with Muse."
   },
+  "https://www.saastr.com/net-new-customers-are-the-first-number-ai-breaks-hubspot-down-52-monday-down-86-cloudflare-up-110/": {
+    "created_at": "2026-12-28T21:24:51.891317+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "B2B companies that charge per seat are seeing significant drops in net new customers and slower growth, while companies that charge per use are experiencing faster expansion driven by AI agent traffic. Despite this split in new customer additions, all six reviewed companies—Twilio, Cloudflare, HubSpot, Monday, Wix, and Figma—beat Wall Street revenue and earnings expectations."
+  },
+  "https://www.saastr.com/norwest-surveyed-190-b2b-revenue-leaders-inbound-fell-to-29-of-pipeline-the-typical-ae-hits-70-of-quota-and-low-win-rate-teams-need-8x-coverage/": {
+    "created_at": "2026-12-28T21:25:07.976934+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Norwest's 4th annual B2B Sales & Marketing Benchmark Report reveals that inbound pipeline has fallen to 29%, while the typical account executive hits 70% of quota. The survey also highlights that sales teams with low win rates under 20% require more than 8x pipeline coverage to make plan."
+  },
   "https://www.saastr.com/nothing-in-b2b-is-inevitable-anymore-live-from-granola-hq-on-agents-that-fire-vendors-million-dollar-aes-and-one-year-contracts/": {
     "created_at": "2026-12-21T20:06:55.670008+00:00",
     "model": "gemini-2.5-flash",
@@ -3454,6 +3490,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Product teams are leveraging AI to deliver faster, yet their outcomes are not improving. This phenomenon, known as the \"AI Productivity Paradox,\" has been recognized by people from across the industry. The business world is grappling with this paradox."
+  },
+  "https://www.svpg.com/year-of-the-product-model/": {
+    "created_at": "2026-12-28T21:24:24.297390+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The author predicts that 2027 will be the \"Year of the Product Model,\" acknowledging that this may be wishful thinking and a repeat of past predictions. However, they believe there are meaningful market signals supporting this view."
   },
   "https://www.ycombinator.com/blog/2027-app-and-demoday-dates/": {
     "created_at": "2026-12-08T22:15:22.166334+00:00",

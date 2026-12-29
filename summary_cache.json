@@ -1433,6 +1433,12 @@
     "prompt_version": 1,
     "summary": "Mercury's CEO shared that its fintech business has reached $1 billion in annualized revenue, marking a 50% increase year over year. The company now serves over 450,000 customers and is launching a payroll service. The conversation also covered AI agents, the startup market, and the fintech industry's cooldown."
   },
+  "https://www.newcomer.co/p/newcomers-envy-list-of-great-stories": {
+    "created_at": "2026-12-29T18:36:38.572180+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Newcomer published a list of in-depth stories and scoops from other publications, including legacy media, digital outlets, and Substacks, that highlight the current era in tech. The curated pieces cover subjects such as tech figures Marc Andreessen and Jensen Huang, the impacts of gambling and prediction markets, and Amazon dropping a Sam Altman movie."
+  },
   "https://www.newcomer.co/p/nvidia-crises-anthropic-ipo-and-off": {
     "created_at": "2026-11-14T16:53:45.095709+00:00",
     "model": "gemini-2.5-flash",
@@ -3262,6 +3268,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "SaaStr launched Ask10K, a live product that uses five independent AI agents to grade 1,436 B2B apps based on whether an agent-run company would actually buy them. The evaluation assesses products across different company stages using criteria like headless usability, API quality, and pricing models."
+  },
+  "https://www.saastr.com/we-grew-revenue-60-this-year-with-3-humans-and-21-agents-what-worked-what-didnt-and-what-changed/": {
+    "created_at": "2026-12-29T18:36:51.506700+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr reports that its revenue is up about 60% this year while operating with three humans and 21 agents, following natural staff attrition and the replacement of work with AI. The company experienced success using agents for tasks like collections and lead follow-ups, though challenges included managing too many tools and high time investments by staff."
   },
   "https://www.saastr.com/we-mentioned-replit-in-214-articles-last-year-for-free-most-vendors-have-no-plan-for-customers-like-that/": {
     "created_at": "2026-09-16T15:21:54.822301+00:00",

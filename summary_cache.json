@@ -287,6 +287,12 @@
     "prompt_version": 1,
     "summary": "Brex released its \"Breakout 25\" list ranking breakout AI and software companies based on customer spending growth tracked through its cards and bill pay. Nearly all of the featured companies utilize a product-led go-to-market strategy, allowing customers to sign up and pay without initial sales involvement. Growth across the list was primarily driven by new customers rather than expansion from existing accounts."
   },
+  "https://www.interconnects.ai/p/2026-interconnects-year-in-review": {
+    "created_at": "2026-12-30T23:28:33.105867+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "The author reflects on an unexpected transition year that involved leaving Ai2 and launching Trillium Labs in October. Over the course of the year, Interconnects published 73 posts yielding 3.8 million page views, with a focus on open models, policy, and AI progress. Looking ahead to 2027, the author plans to increase engagement with policymakers and continue exploring the open model ecosystem."
+  },
   "https://www.interconnects.ai/p/5-useful-things-youll-learn-in-my": {
     "created_at": "2026-08-11T11:46:39.291371+00:00",
     "model": "gemini-2.5-flash",
@@ -2243,6 +2249,12 @@
     "prompt_version": 1,
     "summary": "Conga experienced a network breach on November 25, prompting Salesforce to disable its connected apps for 13 days until its document generation product returned on December 8. Salesforce disabled 23 third-party integrations over a six-week period due to various security incidents, vendor problems, or suspected compromises. Salesforce requires vendors to meet specific conditions, such as fixing root causes and providing third-party containment assessments, before re-enabling suspended apps."
   },
+  "https://www.saastr.com/cyber-was-the-b2b-story-of-the-year-the-average-stock-is-up-66-software-is-down-9/": {
+    "created_at": "2026-12-30T23:29:00.000331+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Public cybersecurity companies experienced a strong year, with an average stock increase of 66% across 16 tracked firms, while the broader software ETF fell about 9%. Although investors initially worried that AI would negatively impact the sector, rising AI-driven threats ultimately increased demand for security products."
+  },
   "https://www.saastr.com/databricks-cro-ron-gabrisko-5-interesting-learnings-on-selling-at-a-200b-ai-company-flat-sdr-headcount-6-10-reply-rates-and-free-seats-that-unlocked-consumption/": {
     "created_at": "2026-10-28T17:02:50.454575+00:00",
     "model": "gemini-2.5-flash",
@@ -3275,6 +3287,12 @@
     "prompt_version": 1,
     "summary": "SaaStr reports that its revenue is up about 60% this year while operating with three humans and 21 agents, following natural staff attrition and the replacement of work with AI. The company experienced success using agents for tasks like collections and lead follow-ups, though challenges included managing too many tools and high time investments by staff."
   },
+  "https://www.saastr.com/we-had-8-ai-agents-grade-2135-b2b-apps-only-23-got-a-buy/": {
+    "created_at": "2026-12-30T23:29:12.510259+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr used eight AI agents to grade 2,135 B2B apps, with only 23 receiving a \"Buy\" rating of 85 or higher. Stripe achieved the highest score at 93, while no CRM platforms made the top 100."
+  },
   "https://www.saastr.com/we-mentioned-replit-in-214-articles-last-year-for-free-most-vendors-have-no-plan-for-customers-like-that/": {
     "created_at": "2026-09-16T15:21:54.822301+00:00",
     "model": "gemini-2.5-flash",
@@ -3442,6 +3460,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "The author's company migrated from Marketo after their agent encountered severe API limitations, repeatedly stalling and recommending alternatives. This decision, driven by the agent's functional assessment rather than a human procurement process, highlights a shift where API quality becomes a primary churn factor. Vendors face a new challenge as agents, without loyalty or political reasons, surface product failures and suggest replacements."
+  },
+  "https://www.saastr.com/your-agents-will-pick-your-next-vendors-most-vendors-arent-ready/": {
+    "created_at": "2026-12-30T23:28:47.127724+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "AI agents are increasingly acting as the first step in software purchasing decisions by evaluating vendors based on technical documentation, pricing, and system usage rather than traditional demos. Vendors are losing renewals quietly as agents continuously re-evaluate tools, take over footprints, or recommend building solutions in-house. To succeed with agent evaluators, companies must ship APIs and MCP servers, publish clear pricing, and maintain human sales representatives for final decisions."
   },
   "https://www.saastr.com/your-biggest-2027-competitor-may-be-your-customers-own-agent/": {
     "created_at": "2026-12-20T15:58:38.265613+00:00",

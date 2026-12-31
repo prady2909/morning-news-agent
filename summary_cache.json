@@ -155,6 +155,12 @@
     "prompt_version": 1,
     "summary": "The source text discusses a monthly roundup of AI and large language model developments, including recent open-weight architecture releases, trends in hybrid attention, pre-training dynamics, and open-weight model efficiency. It also covers performance metrics for specific models like Kimi K3.1 Pro and DeepSeek V4.1 Flash, alongside personal reflections on single-tasking and reading habits."
   },
+  "https://magazine.sebastianraschka.com/p/the-state-of-llms-2026": {
+    "created_at": "2026-12-31T18:29:14.512942+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Sebastian's yearly review analyzes the major LLM developments of 2026, tracking 98 open-weight releases and noting that the performance gap between open-weight and proprietary models remains between three and six months. The article highlights significant architectural efficiencies focused on reducing the KV cache, including grouped-query attention, multi-head latent attention, recurrent hybrids, and looped transformers. It also examines trends in pretraining data scale, post-training methods, inference-time scaling, and the emergence of text decision models."
+  },
   "https://magazine.sebastianraschka.com/p/understanding-positional-embeddings": {
     "created_at": "2026-11-15T17:36:32.138910+00:00",
     "model": "gemini-2.5-flash",
@@ -1943,6 +1949,12 @@
     "prompt_version": 1,
     "summary": "Carta's Q3 2026 report indicates startups on Carta raised $49.3 billion, totaling over $100 billion in the last two quarters, marking the most in any six-month period since Q4 2021-Q1 2022. While total deal count fell 21% year over year, median valuations are up at every stage and companies raising in 2026 secured the best terms of the decade. However, 1 in 3 Series A rounds is a bridge round, and M&A exit rates are tied for the lowest of the decade."
   },
+  "https://www.saastr.com/5-interesting-learnings-from-figma-at-1-5-billion-in-revenue-43-growth-131-nrr-and-a-stock-below-its-33-ipo-price/": {
+    "created_at": "2026-12-31T18:29:41.935988+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Figma reported Q3 2026 revenue of $391.4 million, marking a 43% increase that beat its own guidance. Despite raising its full-year outlook and posting a 12% non-GAAP operating margin, Figma's stock fell 6.37% to close at $22.17."
+  },
   "https://www.saastr.com/5-interesting-learnings-from-gitlab-at-1-13-billion-in-revenue-24-billings-growth-20m-of-flex-in-six-weeks-and-400-basis-points-of-ai-margin-cost/": {
     "created_at": "2026-09-25T15:45:46.692790+00:00",
     "model": "gemini-2.5-flash",
@@ -2734,6 +2746,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "A key sign of unsuccessful investments is when founders lack a comprehensive understanding of their market space. This includes knowing every competitor, market dynamic, player, and pricing, as well as why deals are won or lost, even at the pre-seed stage. Founders without this deep knowledge are often blindsided by competitive moves and may underprice their products due to a lack of market awareness."
+  },
+  "https://www.saastr.com/many-of-you-are-refounding-your-company-in-early-2027-thats-great-but-youre-very-very-late/": {
+    "created_at": "2026-12-31T18:29:27.871708+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "Many B2B companies are planning to \"refound\" around AI in early 2027, but this timeline is years behind early movers like Intercom (now Fin), which began its transition in 2022. Because of this delay, companies facing a 2027 refounding must rapidly re-evaluate their executive seats, shift a majority of R&D to the new AI product within 90 days, and overhaul sales compensation."
   },
   "https://www.saastr.com/meet-our-agents-what-all-20-actually-do-what-they-refuse-to-do-and-every-place-theyve-failed-us/": {
     "created_at": "2026-09-08T14:58:49.873914+00:00",

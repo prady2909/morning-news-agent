@@ -1781,6 +1781,12 @@
     "prompt_version": 1,
     "summary": "SpaceX successfully completed the first-ever full recovery of both stages of an orbital rocket during Starship Flight 16 in Texas. Both the Version 3 Super Heavy booster and the Ship 43 upper stage were caught by the launch tower and are reported to be in good shape for future reflights."
   },
+  "https://www.notboring.co/p/weekly-dose-of-optimism-226": {
+    "created_at": "2027-01-01T18:46:13.158820+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "WashU researchers published validation data in *JAMA Neurology* for an FDA-cleared Alzheimer's blood test tested across more than 3,300 patients in four countries. The blood draw accurately detected brain amyloid pathology and corrected approximately three out of four clinician misdiagnoses."
+  },
   "https://www.saastr.com/2026-is-the-biggest-ipo-year-in-history-but-take-out-one-company-and-its-one-of-the-worst/": {
     "created_at": "2026-08-03T13:43:45.186286+00:00",
     "model": "gemini-2.5-flash",
@@ -1889,6 +1895,12 @@
     "prompt_version": 1,
     "summary": "The document promotes sponsorship opportunities for SaaStr AI Annual 2027, scheduled for May 11-12 at the San Mateo County Event Center. It highlights 2026 event results, noting that top sponsors cleared over 900 leads and deals closed on-site or in weeks, targeting B2B and AI companies."
   },
+  "https://www.saastr.com/25-startups-in-the-top-100-b2b-apps-graded-by-ai-agents/": {
+    "created_at": "2027-01-01T18:46:25.831791+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "A list of 25 private, independent startups founded in the last decade are included among the Top 100 B2B apps graded by AI agents. Most of these featured startups sell to developers, and their products generally feature public documentation, real APIs, and self-service onboarding."
+  },
   "https://www.saastr.com/3-humans-20-ai-agents-and-yes-we-still-need-real-b2b-software/": {
     "created_at": "2026-07-22T12:27:15.435438+00:00",
     "model": "gemini-2.5-flash",
@@ -1900,6 +1912,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Out of 812 B2B apps compared, 37 that rank in the Top 3 on ChatGPT or Claude received scores below 70 from an AI agent named 10K, failing to make its shortlist. The evaluation is based on how well an agent can evaluate, buy, and operate the app, looking at factors like APIs, MCP servers, public pricing, and headless running."
+  },
+  "https://www.saastr.com/4-things-i-wont-do-with-vendors-in-2027-no-logins-no-annual-contracts-no-trust-until-you-prove-it-and-no-get-on-the-phone/": {
+    "created_at": "2027-01-01T18:45:58.142287+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr outlines four new vendor rules for 2027 based on its operations relying primarily on AI agents rather than humans. The rules require vendors to provide reliable API or MCP access without human-in-the-loop setup, offer month-to-month payment terms instead of annual traps, allow automated testing before signing, and eliminate mandatory phone calls for onboarding or changes."
   },
   "https://www.saastr.com/5-4m-impressions-driving-11749-to-their-signup-form-what-advertising-on-saastr-ai-media-actually-delivers/": {
     "created_at": "2026-07-21T12:25:31.318087+00:00",
@@ -3166,6 +3184,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Chief Product & Technology Officers (CPTOs) are appearing in B2B companies, but the author finds the role problematic. They argue CPTOs often fail because they are neither deeply involved with product development nor technical execution. Companies instead require distinct, specialized leaders for product and engineering to maintain speed and expertise, particularly in the Age of AI."
+  },
+  "https://www.saastr.com/the-saaspocalypse-of-2026-was-real-cybersecurity-hid-it/": {
+    "created_at": "2027-01-01T18:45:43.309152+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "In 2026, cybersecurity stocks experienced significant gains, with a median increase of 74%, while most B2B software and seat-priced applications suffered steep losses. This divergence was driven by investors favoring infrastructure and security companies that benefit from AI agents, while selling design tools, CRMs, and seat-priced apps."
   },
   "https://www.saastr.com/the-saastr-ai-guide-to-building-a-top-tier-inbound-ai-agent-17000-conversations-600-meetings-booked-and-60-more-new-business/": {
     "created_at": "2026-09-24T15:46:02.568117+00:00",

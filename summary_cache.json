@@ -149,6 +149,12 @@
     "prompt_version": 1,
     "summary": "Sebastian Raschka introduces the first episode of Ahead of AI to Go, sharing technical stories from his Ahead of AI articles. Topics include unexpected memory requirements when running Qwen4 on his DGX Spark, looped transformers, and the gap between open-weight and proprietary LLMs."
   },
+  "https://magazine.sebastianraschka.com/p/my-ai-predictions-for-2027-283a4756": {
+    "created_at": "2027-01-02T17:16:49.624920+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "This 20-minute podcast episode focuses on AI predictions, featuring a review of five predictions from 2026 and five new predictions for 2027. The 2027 predictions cover specific topics like LLM architectures and the open-weight gap, alongside speculative areas such as software development, robotics, and AI fatigue."
+  },
   "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": {
     "created_at": "2026-12-19T15:43:43.377299+00:00",
     "model": "gemini-2.5-flash",
@@ -2909,6 +2915,12 @@
     "prompt_version": 1,
     "summary": "Customers' AI agents will find ways to pay less for API price increases, as the author's own agents have already demonstrated. These agents can significantly reduce API calls, move data, run alternative vendors, or migrate entirely for minimal cost. Vendors are advised not to base price increases on raw API call volume, but rather on services customers cannot easily rebuild, as agents review pricing instantly and aggressively."
   },
+  "https://www.saastr.com/ranking-1-in-chatgpt-wont-get-ai-agents-to-buy-you/": {
+    "created_at": "2027-01-02T17:17:16.455810+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "A study of 812 B2B apps shows there is almost zero correlation between ranking #1 in AI search engines like ChatGPT or Claude and whether AI agents will actually decide to buy the software. Even apps holding the top spot fail the buy bar most of the time, while many top-scoring apps sit completely outside the top 10 rankings. While AEO visibility helps apps get discovered, actual purchasing decisions depend on Stage 2 factors like transparent pricing, workable products, and accessible documentation."
+  },
   "https://www.saastr.com/rfp-lost-small-size/": {
     "created_at": "2026-07-23T12:26:08.751800+00:00",
     "model": "gemini-2.5-flash",
@@ -2944,6 +2956,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "SaaStr AI's 10K was featured in the Wall Street Journal for its role as a specialized agent in lean startups. It began as an AI VP of Marketing, and now handles tasks such as optimizing pricing to increase attendance, managing marketing campaigns, and performing finance and RevOps functions. This agent does more work than any other at SaaStr, which operates with three humans and over twenty agents."
+  },
+  "https://www.saastr.com/saastr-ai-app-of-the-week-1mind-the-ai-seller-that-runs-the-demo-and-beat-drifts-win-rate-at-samsara-by-24-points/": {
+    "created_at": "2027-01-02T17:17:32.870873+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "1mind builds AI \"Superhumans\" with faces, voices, and product knowledge to handle inbound sales calls, demos, and customer success tasks. Companies like HubSpot and ZoomInfo use the tool to qualify leads and increase engagement or conversions. Clari and Salesloft have also agreed to refer former Drift customers to 1mind following Drift's planned wind-down."
   },
   "https://www.saastr.com/saastr-ai-app-of-the-week-avature-cortex-runs-your-recruiting-agents-and-shows-it-what-each-one-actually-costs/": {
     "created_at": "2026-12-05T19:08:08.389861+00:00",
@@ -3250,6 +3268,12 @@
     "model": "gemini-2.5-flash",
     "prompt_version": 1,
     "summary": "Ron Gabrisko, Databricks CRO, shared learnings on scaling sales, noting that while selling fundamentals endure, the company's approach to hiring, training, and operations has evolved significantly. Databricks now leverages AI agents for tasks like research and proposals, enabling reps to focus 60% of their time on customer interactions, including new executive buyers. Key strategies include hiring reps who build working demos, continuous certification, and consumption-based pricing with free users to drive product adoption and revenue."
+  },
+  "https://www.saastr.com/top-10-learnings-from-running-ai-agents-in-production-the-past-12-months/": {
+    "created_at": "2027-01-02T17:17:02.453276+00:00",
+    "model": "gemini-2.5-flash",
+    "prompt_version": 1,
+    "summary": "SaaStr now runs on a consolidated roster of about 20 AI agents—with approximately six handling core daily tasks—after peaking near 30 agents. These agents have taken over complex workflows like vendor management, quoting, and customer operations, while shifting from simple task execution to agenda-level decision-making."
   },
   "https://www.saastr.com/top-10-mistakes-i-see-new-vp-of-sales-make-the-first-week-on-the-job/": {
     "created_at": "2026-08-21T11:29:20.465276+00:00",
